@@ -1,0 +1,2308 @@
+{
+    "chunks": [
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 0.0,
+            "end": 6.0,
+            "text": " Hey guys, welcome to my YouTube channel. This is day 2 of 100 days of Machine Learning."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 6.0,
+            "end": 13.0,
+            "text": " In this video, we are going to talk about a very important topic. AI vs ML vs DL."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 13.0,
+            "end": 18.0,
+            "text": " So I have always noticed that whenever a beginner enters this field, this is the first curiosity they have."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 18.0,
+            "end": 24.0,
+            "text": " They ping me, they ask what is the difference between AI, ML and DL."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 24.0,
+            "end": 32.0,
+            "text": " If you google AI vs ML vs DL, then mostly you will get this picture."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 32.0,
+            "end": 38.0,
+            "text": " Where you will see 3 circles. The outer circle represents AI."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 38.0,
+            "end": 43.0,
+            "text": " Inside that circle is ML and DL."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 43.0,
+            "end": 49.0,
+            "text": " Now, the biggest thing is AI."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 49.0,
+            "end": 54.0,
+            "text": " And inside AI, there is a subset of ML and DL."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 54.0,
+            "end": 59.0,
+            "text": " Which is actually correct. But what I want is to give you a very good intuition."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 59.0,
+            "end": 63.0,
+            "text": " Why is it so? So let's discuss that."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 63.0,
+            "end": 67.0,
+            "text": " Let's first discuss about AI. AI stands for Artificial Intelligence."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 67.0,
+            "end": 72.0,
+            "text": " Or you can say, putting intelligence in machines."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 72.0,
+            "end": 76.0,
+            "text": " This idea has been around for a long time. Probably for 100 years."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 76.0,
+            "end": 81.0,
+            "text": " We humans think that what if machines can become intelligent like us."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 81.0,
+            "end": 85.0,
+            "text": " Now, if you think carefully, what is intelligence?"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 85.0,
+            "end": 91.0,
+            "text": " We humans are better, advanced, evolved than other biological species."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 91.0,
+            "end": 95.0,
+            "text": " Because of our intelligence. But what exactly is intelligence?"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 95.0,
+            "end": 99.0,
+            "text": " If you study about intelligence, you will understand."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 99.0,
+            "end": 103.0,
+            "text": " It is a complex thing. And it is made up of multiple things."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 103.0,
+            "end": 107.0,
+            "text": " There is pattern recognition, which we use on a day to day level."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 107.0,
+            "end": 112.0,
+            "text": " Coding, solving puzzles, IQ."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 112.0,
+            "end": 115.0,
+            "text": " It also includes creativity and imagination."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 115.0,
+            "end": 118.0,
+            "text": " It also includes emotional intelligence."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 118.0,
+            "end": 121.0,
+            "text": " Our intelligence is a very complex thing."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 121.0,
+            "end": 124.0,
+            "text": " Which has a lot of other things."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 124.0,
+            "end": 128.0,
+            "text": " If you talk about AI, then at this point, we humans are pursuing AI."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 128.0,
+            "end": 131.0,
+            "text": " It is a subset of actual intelligence."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 131.0,
+            "end": 134.0,
+            "text": " We are trying to make a general intelligence."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 134.0,
+            "end": 137.0,
+            "text": " Which behaves exactly like us. But it is actually very difficult."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 137.0,
+            "end": 141.0,
+            "text": " So what we people are trying to do. We are trying to go a specific path."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 141.0,
+            "end": 145.0,
+            "text": " And that is pattern recognition. So most of the AI stuff that you will see around."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 145.0,
+            "end": 148.0,
+            "text": " That is mostly related to pattern recognition."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 148.0,
+            "end": 152.0,
+            "text": " We cannot go for creativity and imagination at this point."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 152.0,
+            "end": 155.0,
+            "text": " Or emotional intelligence at this point."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 155.0,
+            "end": 158.0,
+            "text": " Because that is hard to quantify. We don't know the correct results."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 158.0,
+            "end": 161.0,
+            "text": " We don't know the equation of love."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 161.0,
+            "end": 164.0,
+            "text": " Or how to measure creativity."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 164.0,
+            "end": 167.0,
+            "text": " So what is measurable for us, quantifiable is pattern recognition."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 167.0,
+            "end": 170.0,
+            "text": " And that is why at this point, whatever AI you see."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 170.0,
+            "end": 173.0,
+            "text": " That is mostly related to pattern recognition."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 173.0,
+            "end": 176.0,
+            "text": " Now let's talk about AI."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 176.0,
+            "end": 179.0,
+            "text": " Let's talk about all the work that has been done so far."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 179.0,
+            "end": 182.0,
+            "text": " So this idea started floating around."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 182.0,
+            "end": 185.0,
+            "text": " At that time, Alan Turing and all. They started thinking that"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 185.0,
+            "end": 188.0,
+            "text": " Can intelligence be put in machines or not?"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 188.0,
+            "end": 191.0,
+            "text": " And at that point, some such systems were started to be made."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 191.0,
+            "end": 194.0,
+            "text": " Which were intelligent. In fact, at that time,"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 194.0,
+            "end": 197.0,
+            "text": " A new wave of intelligence came. AI."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 197.0,
+            "end": 200.0,
+            "text": " Which we call symbolic AI. Where what is done?"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 200.0,
+            "end": 203.0,
+            "text": " What do you do in symbolic AI? You build a very big knowledge system."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 203.0,
+            "end": 206.0,
+            "text": " Using if-else conditions."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 206.0,
+            "end": 209.0,
+            "text": " For every condition, you write a logic."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 209.0,
+            "end": 212.0,
+            "text": " And from that symbolic AI, expert systems were started to be made."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 212.0,
+            "end": 215.0,
+            "text": " Like if you have played chess in childhood."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 215.0,
+            "end": 218.0,
+            "text": " Against a computer."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 218.0,
+            "end": 221.0,
+            "text": " That was actually an expert system. Where an expert was made."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 221.0,
+            "end": 224.0,
+            "text": " All the knowledge was taken out of it and converted into a code."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 224.0,
+            "end": 227.0,
+            "text": " And then we play chess against that code."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 227.0,
+            "end": 230.0,
+            "text": " Now what happens in expert systems?"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 230.0,
+            "end": 233.0,
+            "text": " Expert systems have a knowledge base. Which we take from an expert."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 233.0,
+            "end": 236.0,
+            "text": " And then there is an inference engine. A program."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 236.0,
+            "end": 239.0,
+            "text": " Which does decision making based on that knowledge."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 239.0,
+            "end": 242.0,
+            "text": " So in 80s, everyone started thinking that"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 242.0,
+            "end": 245.0,
+            "text": " Expert systems are the future of AI."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 245.0,
+            "end": 248.0,
+            "text": " And AI and expert systems were synonymous at that point of time."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 248.0,
+            "end": 251.0,
+            "text": " But later people realized that expert systems have some flaws."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 251.0,
+            "end": 254.0,
+            "text": " What are those flaws? Expert systems work on very closed problems."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 254.0,
+            "end": 257.0,
+            "text": " Means on very specific problems."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 257.0,
+            "end": 260.0,
+            "text": " Like playing chess. Or I don't know."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 260.0,
+            "end": 263.0,
+            "text": " Or doing a drunk detection for medical purposes."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 263.0,
+            "end": 266.0,
+            "text": " But if you give it a problem which is a little fuzzy."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 266.0,
+            "end": 269.0,
+            "text": " Which has a fuzzy logic."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 269.0,
+            "end": 272.0,
+            "text": " Like I don't know."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 272.0,
+            "end": 275.0,
+            "text": " There is a dog in an image."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 275.0,
+            "end": 278.0,
+            "text": " And you have to detect it. Now this is fuzzy logic."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 278.0,
+            "end": 281.0,
+            "text": " Because there are so many breeds of dogs. And all their features are different."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 281.0,
+            "end": 284.0,
+            "text": " So if you start writing inference."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 284.0,
+            "end": 287.0,
+            "text": " You cannot write all the conditions."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 287.0,
+            "end": 290.0,
+            "text": " So there is an expert system which can actually classify dogs in a given image."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 290.0,
+            "end": 293.0,
+            "text": " So these types of problems where there was fuzzy logic."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 293.0,
+            "end": 296.0,
+            "text": " Image classification."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 296.0,
+            "end": 299.0,
+            "text": " Voice recognition. And there were many other areas."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 299.0,
+            "end": 302.0,
+            "text": " Where this symbolic AI logic was not applicable."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 302.0,
+            "end": 305.0,
+            "text": " And that is why expert systems were left behind."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 305.0,
+            "end": 308.0,
+            "text": " And then came machine learning. Which solved this problem."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 308.0,
+            "end": 311.0,
+            "text": " So next we are going to discuss is machine learning."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 311.0,
+            "end": 314.0,
+            "text": " So now let's talk about ML. Where does ML fit?"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 314.0,
+            "end": 317.0,
+            "text": " So if you have seen the last video."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 317.0,
+            "end": 320.0,
+            "text": " I told you the definition of ML."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 320.0,
+            "end": 323.0,
+            "text": " ML is a branch of computer science."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 323.0,
+            "end": 326.0,
+            "text": " Where you use statistical techniques."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 326.0,
+            "end": 329.0,
+            "text": " To find patterns in your data."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 329.0,
+            "end": 332.0,
+            "text": " Or we can say effectively."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 332.0,
+            "end": 335.0,
+            "text": " The technique to learn patterns in data."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 335.0,
+            "end": 338.0,
+            "text": " We call it machine learning."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 338.0,
+            "end": 341.0,
+            "text": " The most important difference between ML and symbolic AI."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 341.0,
+            "end": 344.0,
+            "text": " Is that you never do explicit programming in ML."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 344.0,
+            "end": 347.0,
+            "text": " Explicit programming means rule based programming."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 347.0,
+            "end": 350.0,
+            "text": " You are writing a logic for everything."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 350.0,
+            "end": 353.0,
+            "text": " You don't do this in ML. Instead what you do is."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 353.0,
+            "end": 356.0,
+            "text": " You have a data. There is input and output in the data."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 356.0,
+            "end": 359.0,
+            "text": " And you feed that data to your system."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 359.0,
+            "end": 362.0,
+            "text": " And your system's job is to find rules or patterns."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 362.0,
+            "end": 365.0,
+            "text": " To find mathematical patterns. So that when you get new input."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 365.0,
+            "end": 368.0,
+            "text": " Now that you know the rules. You can tell new output or prediction."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 368.0,
+            "end": 371.0,
+            "text": " Now why is this approach better than symbolic AI?"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 371.0,
+            "end": 374.0,
+            "text": " It is easy to understand."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 374.0,
+            "end": 377.0,
+            "text": " Where was symbolic AI failing?"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 377.0,
+            "end": 380.0,
+            "text": " In fuzzy logic based problems."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 380.0,
+            "end": 383.0,
+            "text": " Like image classification problem where you have to classify dogs."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 383.0,
+            "end": 386.0,
+            "text": " Now here you cannot write rules."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 386.0,
+            "end": 389.0,
+            "text": " To identify every dog breed."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 389.0,
+            "end": 392.0,
+            "text": " But in ML you don't have to write rules."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 392.0,
+            "end": 395.0,
+            "text": " Rules will be generated by your system."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 395.0,
+            "end": 398.0,
+            "text": " Now what I will do is."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 398.0,
+            "end": 401.0,
+            "text": " I will provide my system with a lot of photographs."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 401.0,
+            "end": 404.0,
+            "text": " Of a lot of different dog breeds."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 404.0,
+            "end": 407.0,
+            "text": " I will show a lot of photos."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 407.0,
+            "end": 410.0,
+            "text": " Now what the system will do is."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 410.0,
+            "end": 413.0,
+            "text": " It will automatically try to find underlying representation of the data."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 413.0,
+            "end": 416.0,
+            "text": " This is called learning."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 416.0,
+            "end": 419.0,
+            "text": " This is called learning."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 419.0,
+            "end": 422.0,
+            "text": " And if you show a lot of photos."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 422.0,
+            "end": 425.0,
+            "text": " Eventually it will be ready to classify."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 425.0,
+            "end": 428.0,
+            "text": " Whether a given image has a dog."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 428.0,
+            "end": 431.0,
+            "text": " In it or not."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 431.0,
+            "end": 434.0,
+            "text": " So that is the main idea."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 434.0,
+            "end": 437.0,
+            "text": " The idea is why write rules."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 437.0,
+            "end": 440.0,
+            "text": " Instead show data."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 440.0,
+            "end": 443.0,
+            "text": " And your system will automatically understand."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 443.0,
+            "end": 446.0,
+            "text": " In a way we do the same."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 446.0,
+            "end": 449.0,
+            "text": " We are shown."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 449.0,
+            "end": 452.0,
+            "text": " And that learning is inspired from our own evolution."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 452.0,
+            "end": 455.0,
+            "text": " So this was ML."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 455.0,
+            "end": 458.0,
+            "text": " And guess what this small idea."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 458.0,
+            "end": 461.0,
+            "text": " Rather than writing rules for everything."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 461.0,
+            "end": 464.0,
+            "text": " You can just provide data and rules will be generated automatically."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 464.0,
+            "end": 467.0,
+            "text": " This has changed the industry."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 467.0,
+            "end": 470.0,
+            "text": " In last 30 years."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 470.0,
+            "end": 473.0,
+            "text": " It has been just 30 years."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 473.0,
+            "end": 476.0,
+            "text": " And this thing has been revolutionary."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 476.0,
+            "end": 479.0,
+            "text": " Machine learning is flying high."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 479.0,
+            "end": 482.0,
+            "text": " Many people say."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 482.0,
+            "end": 485.0,
+            "text": " Machine learning is nothing but statistics."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 485.0,
+            "end": 488.0,
+            "text": " But to be honest."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 488.0,
+            "end": 491.0,
+            "text": " It is not purely statistics."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 491.0,
+            "end": 494.0,
+            "text": " We are using statistical tools."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 494.0,
+            "end": 497.0,
+            "text": " But not much mathematics."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 497.0,
+            "end": 500.0,
+            "text": " It is highly practical."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 500.0,
+            "end": 503.0,
+            "text": " It is engineering based."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 503.0,
+            "end": 506.0,
+            "text": " So machine learning."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 506.0,
+            "end": 509.0,
+            "text": " Now comes the question."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 509.0,
+            "end": 512.0,
+            "text": " What is deep learning?"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 512.0,
+            "end": 515.0,
+            "text": " If machine learning was able to do everything."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 515.0,
+            "end": 518.0,
+            "text": " Then why is deep learning needed?"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 518.0,
+            "end": 521.0,
+            "text": " Let's do the discussion about deep learning in two parts."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 521.0,
+            "end": 524.0,
+            "text": " First let's discuss what is deep learning."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 524.0,
+            "end": 527.0,
+            "text": " And then why is deep learning needed."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 527.0,
+            "end": 530.0,
+            "text": " Deep learning is very recent."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 530.0,
+            "end": 533.0,
+            "text": " It was not very popular in the beginning."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 533.0,
+            "end": 536.0,
+            "text": " But it has come to the peak after 2012."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 536.0,
+            "end": 539.0,
+            "text": " We are hearing a lot about deep learning."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 539.0,
+            "end": 542.0,
+            "text": " Deep learning is basically a class of algorithms."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 542.0,
+            "end": 545.0,
+            "text": " First of all it is machine learning."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 545.0,
+            "end": 548.0,
+            "text": " It is not different."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 548.0,
+            "end": 551.0,
+            "text": " Don't ever think that deep learning is something else."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 551.0,
+            "end": 554.0,
+            "text": " Same procedures and process flow you use in deep learning."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 554.0,
+            "end": 557.0,
+            "text": " Same data."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 557.0,
+            "end": 560.0,
+            "text": " Same flow."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 560.0,
+            "end": 563.0,
+            "text": " Same flow."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 563.0,
+            "end": 566.0,
+            "text": " Same flow."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 566.0,
+            "end": 569.0,
+            "text": " Deep learning is essentially machine learning."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 569.0,
+            "end": 572.0,
+            "text": " It is just that the algorithms you use here."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 572.0,
+            "end": 575.0,
+            "text": " They are different."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 575.0,
+            "end": 578.0,
+            "text": " They are inspired by biology."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 578.0,
+            "end": 581.0,
+            "text": " I would not say that it works like our brain."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 581.0,
+            "end": 584.0,
+            "text": " Deep learning is wrong."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 584.0,
+            "end": 587.0,
+            "text": " Deep learning is inspired by biology."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 587.0,
+            "end": 590.0,
+            "text": " But we can't say that deep learning works like our brain."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 590.0,
+            "end": 593.0,
+            "text": " To be honest we don't understand how our brain works."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 593.0,
+            "end": 596.0,
+            "text": " Deep learning is a mathematical model."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 596.0,
+            "end": 599.0,
+            "text": " It is just that its core unit."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 599.0,
+            "end": 602.0,
+            "text": " The smallest unit."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 602.0,
+            "end": 605.0,
+            "text": " It is based on biological neurons."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 605.0,
+            "end": 608.0,
+            "text": " That is why there is a biological connection."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 608.0,
+            "end": 611.0,
+            "text": " A lot of people are confused."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 611.0,
+            "end": 614.0,
+            "text": " That is about deep learning."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 614.0,
+            "end": 617.0,
+            "text": " Why is deep learning used?"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 617.0,
+            "end": 620.0,
+            "text": " Why is deep learning so famous?"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 620.0,
+            "end": 623.0,
+            "text": " There are certain things that machine learning can't do."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 623.0,
+            "end": 626.0,
+            "text": " You can say that it can't do that well."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 626.0,
+            "end": 629.0,
+            "text": " That is where deep learning shines."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 629.0,
+            "end": 632.0,
+            "text": " Machine learning has a big problem."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 632.0,
+            "end": 635.0,
+            "text": " You have to provide features."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 635.0,
+            "end": 638.0,
+            "text": " You have to tell what will happen in the input."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 638.0,
+            "end": 641.0,
+            "text": " If you have to classify dogs and cats."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 641.0,
+            "end": 644.0,
+            "text": " In an image."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 644.0,
+            "end": 647.0,
+            "text": " If you have to classify dogs and cats."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 647.0,
+            "end": 650.0,
+            "text": " You will have to specify the features."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 650.0,
+            "end": 653.0,
+            "text": " Dogs and cats."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 653.0,
+            "end": 656.0,
+            "text": " If the ears are pointed, it has to be a dog."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 656.0,
+            "end": 659.0,
+            "text": " If the moustache is pointed, it has to be a cat."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 659.0,
+            "end": 662.0,
+            "text": " If the tail is turned, it has to be a dog."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 662.0,
+            "end": 665.0,
+            "text": " You have to define features like this."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 665.0,
+            "end": 668.0,
+            "text": " If you are in the space of machine learning."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 668.0,
+            "end": 671.0,
+            "text": " But if you are in the space of deep learning."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 671.0,
+            "end": 674.0,
+            "text": " Deep learning automatically detects features."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 674.0,
+            "end": 677.0,
+            "text": " You don't have to create them."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 677.0,
+            "end": 680.0,
+            "text": " If you are working on fuzzy logic based problems."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 680.0,
+            "end": 683.0,
+            "text": " Where you don't know what features can exist."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 683.0,
+            "end": 686.0,
+            "text": " Deep learning can be very useful there."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 686.0,
+            "end": 689.0,
+            "text": " I will give you one more example."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 689.0,
+            "end": 692.0,
+            "text": " We were trying to make a system."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 692.0,
+            "end": 695.0,
+            "text": " We were trying to make a system."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 695.0,
+            "end": 698.0,
+            "text": " We were trying to make a system."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 698.0,
+            "end": 701.0,
+            "text": " We were trying to make a system."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 701.0,
+            "end": 704.0,
+            "text": " If you work in machine learning."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 704.0,
+            "end": 707.0,
+            "text": " You will have to create features."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 707.0,
+            "end": 710.0,
+            "text": " You will have to create those features."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 710.0,
+            "end": 713.0,
+            "text": " You will be able to create those features."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 713.0,
+            "end": 716.0,
+            "text": " If you have knowledge about that data."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 716.0,
+            "end": 719.0,
+            "text": " If you have more than 2 certifications."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 719.0,
+            "end": 722.0,
+            "text": " If you have more than 2 certifications."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 722.0,
+            "end": 725.0,
+            "text": " If you have 90-95%"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 725.0,
+            "end": 728.0,
+            "text": " If you have backlogs."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 728.0,
+            "end": 731.0,
+            "text": " These are all individual features."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 731.0,
+            "end": 734.0,
+            "text": " If you are working in deep learning."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 734.0,
+            "end": 737.0,
+            "text": " You have to provide raw text."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 737.0,
+            "end": 740.0,
+            "text": " It will automatically create those features."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 740.0,
+            "end": 743.0,
+            "text": " That is one of the big differences."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 743.0,
+            "end": 746.0,
+            "text": " You don't have to be concerned about the features."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 746.0,
+            "end": 749.0,
+            "text": " Deep learning will automatically extract those features."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 749.0,
+            "end": 752.0,
+            "text": " You have to create those features."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 752.0,
+            "end": 755.0,
+            "text": " That is difficult."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 755.0,
+            "end": 758.0,
+            "text": " You have to understand which features are right."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 758.0,
+            "end": 761.0,
+            "text": " In deep learning, the more layers you add."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 761.0,
+            "end": 764.0,
+            "text": " In deep learning, the more layers you add."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 764.0,
+            "end": 767.0,
+            "text": " The more classification you do."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 767.0,
+            "end": 770.0,
+            "text": " The more classification you do."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 770.0,
+            "end": 773.0,
+            "text": " The more layers you add."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 774.0,
+            "end": 777.0,
+            "text": " The system's efficiency and the power to predict."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 777.0,
+            "end": 780.0,
+            "text": " The system's efficiency and the power to predict."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 780.0,
+            "end": 783.0,
+            "text": " Improves with every layer."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 783.0,
+            "end": 786.0,
+            "text": " Improves with every layer."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 786.0,
+            "end": 789.0,
+            "text": " If you see this image."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 789.0,
+            "end": 792.0,
+            "text": " Gradually, if we are trying to classify a digit."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 792.0,
+            "end": 795.0,
+            "text": " The first layer will tell you the edges."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 795.0,
+            "end": 798.0,
+            "text": " The second layer will add digits in bits and pieces."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 798.0,
+            "end": 801.0,
+            "text": " The next layer will add those digits."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 801.0,
+            "end": 804.0,
+            "text": " So that is how deep learning works."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 804.0,
+            "end": 806.0,
+            "text": " And this is one of the main reasons"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 806.0,
+            "end": 808.0,
+            "text": " because of which machine learning"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 808.0,
+            "end": 810.0,
+            "text": " where it was not able to do a good job"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 810.0,
+            "end": 813.0,
+            "text": " deep learning was used and deep learning gave good results."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 813.0,
+            "end": 817.0,
+            "text": " The second reason is that deep learning is something"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 817.0,
+            "end": 819.0,
+            "text": " because of the algorithms"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 819.0,
+            "end": 822.0,
+            "text": " that the more data you give deep learning"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 822.0,
+            "end": 825.0,
+            "text": " the more its performance improves."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 825.0,
+            "end": 828.0,
+            "text": " If you see this graph, you will understand"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 828.0,
+            "end": 831.0,
+            "text": " that machine learning models will improve their accuracy"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 831.0,
+            "end": 833.0,
+            "text": " to a point by increasing the data"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 833.0,
+            "end": 835.0,
+            "text": " but after that it stabilizes."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 835.0,
+            "end": 837.0,
+            "text": " This is not the case in deep learning."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 837.0,
+            "end": 839.0,
+            "text": " If you keep giving more data"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 839.0,
+            "end": 842.0,
+            "text": " then your performance will also keep improving."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 842.0,
+            "end": 844.0,
+            "text": " So because of these two three reasons"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 844.0,
+            "end": 847.0,
+            "text": " deep learning has found a space"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 847.0,
+            "end": 850.0,
+            "text": " where it is used a lot"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 850.0,
+            "end": 852.0,
+            "text": " like image classification tasks"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 852.0,
+            "end": 854.0,
+            "text": " basically image related tasks"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 854.0,
+            "end": 856.0,
+            "text": " text related tasks"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 856.0,
+            "end": 859.0,
+            "text": " GANs are also some applications"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 859.0,
+            "end": 861.0,
+            "text": " which are better than machine learning"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 861.0,
+            "end": 863.0,
+            "text": " but then you can ask"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 863.0,
+            "end": 865.0,
+            "text": " why should we use machine learning"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 865.0,
+            "end": 867.0,
+            "text": " if deep learning is so better?"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 867.0,
+            "end": 869.0,
+            "text": " The answer is that where you need a needle"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 869.0,
+            "end": 871.0,
+            "text": " you will not use a sword."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 871.0,
+            "end": 873.0,
+            "text": " So deep learning is a sword."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 873.0,
+            "end": 875.0,
+            "text": " It's a powerful thing. It's a powerful technology."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 875.0,
+            "end": 877.0,
+            "text": " But you will not use it everywhere."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 877.0,
+            "end": 879.0,
+            "text": " In some things, machine learning is really better."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 879.0,
+            "end": 881.0,
+            "text": " On big data"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 881.0,
+            "end": 883.0,
+            "text": " you use deep learning"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 883.0,
+            "end": 884.0,
+            "text": " you get good results"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 884.0,
+            "end": 886.0,
+            "text": " but there is small data"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 886.0,
+            "end": 888.0,
+            "text": " you don't have much data"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 888.0,
+            "end": 889.0,
+            "text": " so you will not use deep learning"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 889.0,
+            "end": 892.0,
+            "text": " because machine learning will give you better results on less data."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 892.0,
+            "end": 893.0,
+            "text": " And guess what?"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 893.0,
+            "end": 895.0,
+            "text": " 90% of the world's data is small data."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 895.0,
+            "end": 897.0,
+            "text": " Big data is just"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 897.0,
+            "end": 899.0,
+            "text": " since you use Facebook, WhatsApp"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 899.0,
+            "end": 901.0,
+            "text": " so you think that everyone has big data"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 901.0,
+            "end": 902.0,
+            "text": " but it is not like that."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 902.0,
+            "end": 904.0,
+            "text": " If you ever go to the industry and work"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 904.0,
+            "end": 906.0,
+            "text": " then the banking companies, insurance companies"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 906.0,
+            "end": 908.0,
+            "text": " sports analytics companies"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 908.0,
+            "end": 909.0,
+            "text": " they don't have a lot of data."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 909.0,
+            "end": 911.0,
+            "text": " So in such scenarios, machine learning"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 911.0,
+            "end": 913.0,
+            "text": " is still very useful."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 913.0,
+            "end": 915.0,
+            "text": " So that is the complete hierarchy."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 915.0,
+            "end": 916.0,
+            "text": " Let me summarize it once."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 916.0,
+            "end": 918.0,
+            "text": " The biggest term is AI."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 918.0,
+            "end": 921.0,
+            "text": " We are all behind this thing that we have to make AI."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 921.0,
+            "end": 923.0,
+            "text": " Now the most efficient system to make AI is"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 923.0,
+            "end": 924.0,
+            "text": " machine learning."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 924.0,
+            "end": 926.0,
+            "text": " And in machine learning"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 926.0,
+            "end": 928.0,
+            "text": " there is a way to solve some such problems"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 928.0,
+            "end": 930.0,
+            "text": " which are very complex problems"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 930.0,
+            "end": 932.0,
+            "text": " which is called deep learning."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 932.0,
+            "end": 933.0,
+            "text": " And in today's date"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 933.0,
+            "end": 934.0,
+            "text": " deep learning and machine learning"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 934.0,
+            "end": 935.0,
+            "text": " both are very famous."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 935.0,
+            "end": 936.0,
+            "text": " Now you never know"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 936.0,
+            "end": 937.0,
+            "text": " to make general AI"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 937.0,
+            "end": 938.0,
+            "text": " it can be after 10 years"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 938.0,
+            "end": 940.0,
+            "text": " something completely out of the box"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 940.0,
+            "end": 941.0,
+            "text": " something new comes"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 941.0,
+            "end": 944.0,
+            "text": " So if at this point you are planning to learn to build AI"
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 944.0,
+            "end": 947.0,
+            "text": " machine learning and deep learning is the right path."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 947.0,
+            "end": 950.0,
+            "text": " So I hope you understood this video."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 950.0,
+            "end": 953.0,
+            "text": " If so, please consider subscribing."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 953.0,
+            "end": 955.0,
+            "text": " I will try to put a new video everyday."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 955.0,
+            "end": 958.0,
+            "text": " This is our goal 100 days of machine learning."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 958.0,
+            "end": 959.0,
+            "text": " So yeah, that's it."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 959.0,
+            "end": 960.0,
+            "text": " Thanks for watching."
+        },
+        {
+            "number": "1",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 960.0,
+            "end": 961.0,
+            "text": " We will meet in the next video."
+        }
+    ],
+    "text": " Hey guys, welcome to my YouTube channel. This is day 2 of 100 days of Machine Learning. In this video, we are going to talk about a very important topic. AI vs ML vs DL. So I have always noticed that whenever a beginner enters this field, this is the first curiosity they have. They ping me, they ask what is the difference between AI, ML and DL. If you google AI vs ML vs DL, then mostly you will get this picture. Where you will see 3 circles. The outer circle represents AI. Inside that circle is ML and DL. Now, the biggest thing is AI. And inside AI, there is a subset of ML and DL. Which is actually correct. But what I want is to give you a very good intuition. Why is it so? So let's discuss that. Let's first discuss about AI. AI stands for Artificial Intelligence. Or you can say, putting intelligence in machines. This idea has been around for a long time. Probably for 100 years. We humans think that what if machines can become intelligent like us. Now, if you think carefully, what is intelligence? We humans are better, advanced, evolved than other biological species. Because of our intelligence. But what exactly is intelligence? If you study about intelligence, you will understand. It is a complex thing. And it is made up of multiple things. There is pattern recognition, which we use on a day to day level. Coding, solving puzzles, IQ. It also includes creativity and imagination. It also includes emotional intelligence. Our intelligence is a very complex thing. Which has a lot of other things. If you talk about AI, then at this point, we humans are pursuing AI. It is a subset of actual intelligence. We are trying to make a general intelligence. Which behaves exactly like us. But it is actually very difficult. So what we people are trying to do. We are trying to go a specific path. And that is pattern recognition. So most of the AI stuff that you will see around. That is mostly related to pattern recognition. We cannot go for creativity and imagination at this point. Or emotional intelligence at this point. Because that is hard to quantify. We don't know the correct results. We don't know the equation of love. Or how to measure creativity. So what is measurable for us, quantifiable is pattern recognition. And that is why at this point, whatever AI you see. That is mostly related to pattern recognition. Now let's talk about AI. Let's talk about all the work that has been done so far. So this idea started floating around. At that time, Alan Turing and all. They started thinking that Can intelligence be put in machines or not? And at that point, some such systems were started to be made. Which were intelligent. In fact, at that time, A new wave of intelligence came. AI. Which we call symbolic AI. Where what is done? What do you do in symbolic AI? You build a very big knowledge system. Using if-else conditions. For every condition, you write a logic. And from that symbolic AI, expert systems were started to be made. Like if you have played chess in childhood. Against a computer. That was actually an expert system. Where an expert was made. All the knowledge was taken out of it and converted into a code. And then we play chess against that code. Now what happens in expert systems? Expert systems have a knowledge base. Which we take from an expert. And then there is an inference engine. A program. Which does decision making based on that knowledge. So in 80s, everyone started thinking that Expert systems are the future of AI. And AI and expert systems were synonymous at that point of time. But later people realized that expert systems have some flaws. What are those flaws? Expert systems work on very closed problems. Means on very specific problems. Like playing chess. Or I don't know. Or doing a drunk detection for medical purposes. But if you give it a problem which is a little fuzzy. Which has a fuzzy logic. Like I don't know. There is a dog in an image. And you have to detect it. Now this is fuzzy logic. Because there are so many breeds of dogs. And all their features are different. So if you start writing inference. You cannot write all the conditions. So there is an expert system which can actually classify dogs in a given image. So these types of problems where there was fuzzy logic. Image classification. Voice recognition. And there were many other areas. Where this symbolic AI logic was not applicable. And that is why expert systems were left behind. And then came machine learning. Which solved this problem. So next we are going to discuss is machine learning. So now let's talk about ML. Where does ML fit? So if you have seen the last video. I told you the definition of ML. ML is a branch of computer science. Where you use statistical techniques. To find patterns in your data. Or we can say effectively. The technique to learn patterns in data. We call it machine learning. The most important difference between ML and symbolic AI. Is that you never do explicit programming in ML. Explicit programming means rule based programming. You are writing a logic for everything. You don't do this in ML. Instead what you do is. You have a data. There is input and output in the data. And you feed that data to your system. And your system's job is to find rules or patterns. To find mathematical patterns. So that when you get new input. Now that you know the rules. You can tell new output or prediction. Now why is this approach better than symbolic AI? It is easy to understand. Where was symbolic AI failing? In fuzzy logic based problems. Like image classification problem where you have to classify dogs. Now here you cannot write rules. To identify every dog breed. But in ML you don't have to write rules. Rules will be generated by your system. Now what I will do is. I will provide my system with a lot of photographs. Of a lot of different dog breeds. I will show a lot of photos. Now what the system will do is. It will automatically try to find underlying representation of the data. This is called learning. This is called learning. And if you show a lot of photos. Eventually it will be ready to classify. Whether a given image has a dog. In it or not. So that is the main idea. The idea is why write rules. Instead show data. And your system will automatically understand. In a way we do the same. We are shown. And that learning is inspired from our own evolution. So this was ML. And guess what this small idea. Rather than writing rules for everything. You can just provide data and rules will be generated automatically. This has changed the industry. In last 30 years. It has been just 30 years. And this thing has been revolutionary. Machine learning is flying high. Many people say. Machine learning is nothing but statistics. But to be honest. It is not purely statistics. We are using statistical tools. But not much mathematics. It is highly practical. It is engineering based. So machine learning. Now comes the question. What is deep learning? If machine learning was able to do everything. Then why is deep learning needed? Let's do the discussion about deep learning in two parts. First let's discuss what is deep learning. And then why is deep learning needed. Deep learning is very recent. It was not very popular in the beginning. But it has come to the peak after 2012. We are hearing a lot about deep learning. Deep learning is basically a class of algorithms. First of all it is machine learning. It is not different. Don't ever think that deep learning is something else. Same procedures and process flow you use in deep learning. Same data. Same flow. Same flow. Same flow. Deep learning is essentially machine learning. It is just that the algorithms you use here. They are different. They are inspired by biology. I would not say that it works like our brain. Deep learning is wrong. Deep learning is inspired by biology. But we can't say that deep learning works like our brain. To be honest we don't understand how our brain works. Deep learning is a mathematical model. It is just that its core unit. The smallest unit. It is based on biological neurons. That is why there is a biological connection. A lot of people are confused. That is about deep learning. Why is deep learning used? Why is deep learning so famous? There are certain things that machine learning can't do. You can say that it can't do that well. That is where deep learning shines. Machine learning has a big problem. You have to provide features. You have to tell what will happen in the input. If you have to classify dogs and cats. In an image. If you have to classify dogs and cats. You will have to specify the features. Dogs and cats. If the ears are pointed, it has to be a dog. If the moustache is pointed, it has to be a cat. If the tail is turned, it has to be a dog. You have to define features like this. If you are in the space of machine learning. But if you are in the space of deep learning. Deep learning automatically detects features. You don't have to create them. If you are working on fuzzy logic based problems. Where you don't know what features can exist. Deep learning can be very useful there. I will give you one more example. We were trying to make a system. We were trying to make a system. We were trying to make a system. We were trying to make a system. If you work in machine learning. You will have to create features. You will have to create those features. You will be able to create those features. If you have knowledge about that data. If you have more than 2 certifications. If you have more than 2 certifications. If you have 90-95% If you have backlogs. These are all individual features. If you are working in deep learning. You have to provide raw text. It will automatically create those features. That is one of the big differences. You don't have to be concerned about the features. Deep learning will automatically extract those features. You have to create those features. That is difficult. You have to understand which features are right. In deep learning, the more layers you add. In deep learning, the more layers you add. The more classification you do. The more classification you do. The more layers you add. The system's efficiency and the power to predict. The system's efficiency and the power to predict. Improves with every layer. Improves with every layer. If you see this image. Gradually, if we are trying to classify a digit. The first layer will tell you the edges. The second layer will add digits in bits and pieces. The next layer will add those digits. So that is how deep learning works. And this is one of the main reasons because of which machine learning where it was not able to do a good job deep learning was used and deep learning gave good results. The second reason is that deep learning is something because of the algorithms that the more data you give deep learning the more its performance improves. If you see this graph, you will understand that machine learning models will improve their accuracy to a point by increasing the data but after that it stabilizes. This is not the case in deep learning. If you keep giving more data then your performance will also keep improving. So because of these two three reasons deep learning has found a space where it is used a lot like image classification tasks basically image related tasks text related tasks GANs are also some applications which are better than machine learning but then you can ask why should we use machine learning if deep learning is so better? The answer is that where you need a needle you will not use a sword. So deep learning is a sword. It's a powerful thing. It's a powerful technology. But you will not use it everywhere. In some things, machine learning is really better. On big data you use deep learning you get good results but there is small data you don't have much data so you will not use deep learning because machine learning will give you better results on less data. And guess what? 90% of the world's data is small data. Big data is just since you use Facebook, WhatsApp so you think that everyone has big data but it is not like that. If you ever go to the industry and work then the banking companies, insurance companies sports analytics companies they don't have a lot of data. So in such scenarios, machine learning is still very useful. So that is the complete hierarchy. Let me summarize it once. The biggest term is AI. We are all behind this thing that we have to make AI. Now the most efficient system to make AI is machine learning. And in machine learning there is a way to solve some such problems which are very complex problems which is called deep learning. And in today's date deep learning and machine learning both are very famous. Now you never know to make general AI it can be after 10 years something completely out of the box something new comes So if at this point you are planning to learn to build AI machine learning and deep learning is the right path. So I hope you understood this video. If so, please consider subscribing. I will try to put a new video everyday. This is our goal 100 days of machine learning. So yeah, that's it. Thanks for watching. We will meet in the next video."
+}

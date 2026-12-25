@@ -1,0 +1,4401 @@
+{
+    "chunks": [
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 0.0,
+            "end": 2.72,
+            "text": " Hey guys, welcome to my YouTube channel."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 2.72,
+            "end": 5.36,
+            "text": " In this video, I am going to make an announcement"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 5.36,
+            "end": 9.28,
+            "text": " that I am going to create a new playlist for my YouTube channel."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 9.28,
+            "end": 10.0,
+            "text": " Okay."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 10.0,
+            "end": 11.76,
+            "text": " And I am going to call that playlist"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 11.76,
+            "end": 13.36,
+            "text": " 100 days of machine learning."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 13.36,
+            "end": 14.0,
+            "text": " Okay."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 14.0,
+            "end": 16.240000000000002,
+            "text": " So, you might be thinking,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 16.240000000000002,
+            "end": 17.6,
+            "text": " yes, it sounds a bit interesting."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 17.6,
+            "end": 18.56,
+            "text": " But what is it?"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 18.56,
+            "end": 20.16,
+            "text": " So, here's the thing."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 20.16,
+            "end": 21.6,
+            "text": " In the last few days,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 21.6,
+            "end": 24.8,
+            "text": " many people have messaged me from your side"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 24.8,
+            "end": 27.68,
+            "text": " over WhatsApp and YouTube videos."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 27.759999999999998,
+            "end": 29.28,
+            "text": " That they were not able to find"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 29.28,
+            "end": 31.92,
+            "text": " an end-to-end machine learning playlist on my channel."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 31.92,
+            "end": 32.24,
+            "text": " Okay."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 32.24,
+            "end": 33.6,
+            "text": " And that is true actually."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 33.6,
+            "end": 34.72,
+            "text": " If you go to my channel,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 34.72,
+            "end": 37.68,
+            "text": " you will find videos related to machine learning algorithms."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 37.68,
+            "end": 41.68,
+            "text": " I have made videos on machine learning algorithms."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 41.68,
+            "end": 45.36,
+            "text": " But a complete end-to-end playlist is not on my channel."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 45.36,
+            "end": 46.08,
+            "text": " Okay."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 46.08,
+            "end": 50.72,
+            "text": " So, I thought why not create an end-to-end machine learning playlist."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 51.28,
+            "end": 51.92,
+            "text": " Okay."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 51.92,
+            "end": 53.44,
+            "text": " So, that's the plan."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 53.44,
+            "end": 54.56,
+            "text": " In the next 100 days,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 54.56,
+            "end": 55.760000000000005,
+            "text": " I have planned that"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 55.76,
+            "end": 59.519999999999996,
+            "text": " every day I will shoot and upload one video."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 59.519999999999996,
+            "end": 63.28,
+            "text": " And I have created a proper curriculum."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 63.28,
+            "end": 65.52,
+            "text": " Which based on my experience,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 65.52,
+            "end": 66.24,
+            "text": " my knowledge,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 66.24,
+            "end": 68.24,
+            "text": " I think will be more than sufficient"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 68.24,
+            "end": 70.88,
+            "text": " to teach you intermediate level machine learning."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 70.88,
+            "end": 73.6,
+            "text": " Advance, to be honest, depends on you."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 73.6,
+            "end": 77.28,
+            "text": " But if you are a beginner or a little ahead of a beginner,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 77.28,
+            "end": 80.0,
+            "text": " then if you follow these 100 days,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 80.0,
+            "end": 80.8,
+            "text": " these videos,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 81.36,
+            "end": 85.44,
+            "text": " I hope you will learn machine learning at a good level."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 86.16,
+            "end": 87.2,
+            "text": " Now comes the question,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 87.2,
+            "end": 89.2,
+            "text": " what will be the topics in this playlist?"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 89.2,
+            "end": 91.6,
+            "text": " What will be the topics that we will cover?"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 91.6,
+            "end": 92.24,
+            "text": " Okay."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 92.24,
+            "end": 94.4,
+            "text": " So, I will tell you something about myself."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 94.4,
+            "end": 96.16,
+            "text": " When I started machine learning,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 96.16,
+            "end": 100.4,
+            "text": " my entire focus was on learning machine learning algorithms."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 100.4,
+            "end": 101.12,
+            "text": " Right."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 101.12,
+            "end": 102.8,
+            "text": " But gradually I realized,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 102.8,
+            "end": 104.47999999999999,
+            "text": " as I started learning,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 104.47999999999999,
+            "end": 106.24,
+            "text": " I read all the algorithms one by one,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 106.24,
+            "end": 107.44,
+            "text": " made some projects."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 107.44,
+            "end": 108.64,
+            "text": " Then I realized that"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 108.64,
+            "end": 109.52,
+            "text": " actually in machine learning,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 109.52,
+            "end": 111.28,
+            "text": " you have to learn two things."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 111.28,
+            "end": 112.96,
+            "text": " You have to learn algorithms."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 113.75999999999999,
+            "end": 115.91999999999999,
+            "text": " You should know about algorithms."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 115.91999999999999,
+            "end": 116.72,
+            "text": " But at the same time,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 116.72,
+            "end": 121.91999999999999,
+            "text": " you should know the entire flow of how to do a machine learning project end to end."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 121.91999999999999,
+            "end": 124.63999999999999,
+            "text": " This is called the machine learning life cycle,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 124.63999999999999,
+            "end": 126.39999999999999,
+            "text": " product life cycle."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 126.39999999999999,
+            "end": 127.75999999999999,
+            "text": " And to be honest,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 127.75999999999999,
+            "end": 128.56,
+            "text": " beginners,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 128.56,
+            "end": 130.79999999999998,
+            "text": " especially they don't focus much on this thing."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 131.6,
+            "end": 132.64,
+            "text": " Beginners think that"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 132.64,
+            "end": 134.48,
+            "text": " if you just know the algorithms of machine learning,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 134.48,
+            "end": 135.35999999999999,
+            "text": " then everything is fine."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 135.35999999999999,
+            "end": 136.56,
+            "text": " But it's not like that, guys."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 136.56,
+            "end": 138.32,
+            "text": " So, what I have planned is that"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 138.32,
+            "end": 139.84,
+            "text": " in 100 days,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 139.84,
+            "end": 142.64,
+            "text": " I will start with the basics of machine learning."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 142.64,
+            "end": 146.0,
+            "text": " And I'll cover the entire flow of machine learning."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 146.0,
+            "end": 148.39999999999998,
+            "text": " So, if you want to do a machine learning project,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 149.11999999999998,
+            "end": 152.32,
+            "text": " then whatever possible problems you can face,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 153.11999999999998,
+            "end": 154.07999999999998,
+            "text": " on everything,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 154.07999999999998,
+            "end": 155.04,
+            "text": " on every topic,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 155.04,
+            "end": 156.32,
+            "text": " I'm going to shoot one video."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 156.32,
+            "end": 156.95999999999998,
+            "text": " And to be honest,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 156.95999999999998,
+            "end": 157.67999999999998,
+            "text": " in 100 days,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 157.67999999999998,
+            "end": 159.35999999999999,
+            "text": " we are covering 100 topics."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 159.35999999999999,
+            "end": 160.95999999999998,
+            "text": " I don't think anything will be left."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 160.95999999999998,
+            "end": 161.67999999999998,
+            "text": " Okay."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 161.67999999999998,
+            "end": 162.56,
+            "text": " So, mind you,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 163.35999999999999,
+            "end": 165.67999999999998,
+            "text": " we are not covering any algorithms here."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 165.67999999999998,
+            "end": 168.16,
+            "text": " We are not going to cover any of the algorithms."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 168.16,
+            "end": 171.44,
+            "text": " There is a separate playlist on my channel for algorithms already."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 171.44,
+            "end": 174.64,
+            "text": " So, if you ever want to learn about an algorithm,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 174.64,
+            "end": 177.44,
+            "text": " then you can go to that particular algorithm's playlist"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 177.44,
+            "end": 178.88,
+            "text": " and watch the videos."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 178.88,
+            "end": 180.72,
+            "text": " But in this playlist,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 180.72,
+            "end": 182.96,
+            "text": " the 100 days of machine learning playlist,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 182.96,
+            "end": 185.52,
+            "text": " here we will learn techniques."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 185.52,
+            "end": 186.88,
+            "text": " Here we will learn flow."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 186.88,
+            "end": 188.96,
+            "text": " Here we will learn how to deploy things."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 188.96,
+            "end": 192.4,
+            "text": " We will learn how to perform imputation."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 192.4,
+            "end": 193.92,
+            "text": " How to do data pre-processing."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 193.92,
+            "end": 195.44,
+            "text": " How to do analysis."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 195.44,
+            "end": 196.96,
+            "text": " How to do model selection."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 196.96,
+            "end": 198.07999999999998,
+            "text": " How to do feature selection."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 198.07999999999998,
+            "end": 199.68,
+            "text": " These are very important things."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 199.68,
+            "end": 201.04,
+            "text": " What is bias, variance, trade-off?"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 201.2,
+            "end": 203.6,
+            "text": " These are very important and subtle things"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 203.6,
+            "end": 208.16,
+            "text": " that can make a machine learning engineer better than another machine learning engineer."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 208.16,
+            "end": 209.84,
+            "text": " We are going to cover those things here."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 209.84,
+            "end": 210.39999999999998,
+            "text": " Okay."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 210.39999999999998,
+            "end": 211.76,
+            "text": " So, I am working on the curriculum."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 211.76,
+            "end": 212.88,
+            "text": " To be honest,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 212.88,
+            "end": 213.84,
+            "text": " it is not complete yet."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 214.72,
+            "end": 217.76,
+            "text": " I will upload that curriculum in a few days."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 217.76,
+            "end": 218.72,
+            "text": " In fact,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 218.72,
+            "end": 221.92,
+            "text": " if you have a feedback that you should cover this topic too,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 221.92,
+            "end": 223.28,
+            "text": " you can share that with me."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 223.28,
+            "end": 224.88,
+            "text": " I will cover that too."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 224.88,
+            "end": 225.38,
+            "text": " But,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 225.84,
+            "end": 228.39999999999998,
+            "text": " I am thinking that in 100 days,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 229.20000000000002,
+            "end": 231.92000000000002,
+            "text": " I have to create a resource that is very meaningful for you."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 231.92000000000002,
+            "end": 234.4,
+            "text": " That is very meaningful for your machine learning journey."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 234.4,
+            "end": 235.12,
+            "text": " Okay."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 235.12,
+            "end": 236.72,
+            "text": " Now, you can ask the third question that"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 236.72,
+            "end": 238.16,
+            "text": " for whom will this playlist be for?"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 238.16,
+            "end": 239.76,
+            "text": " For whom is it targeted?"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 239.76,
+            "end": 240.64000000000001,
+            "text": " So, to be honest,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 240.64000000000001,
+            "end": 241.84,
+            "text": " if you are a beginner,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 241.84,
+            "end": 244.24,
+            "text": " then this is for you."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 244.24,
+            "end": 247.44,
+            "text": " And even if you know intermediate machine learning,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 247.44,
+            "end": 249.92000000000002,
+            "text": " even then it could be a great resource for you."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 249.92000000000002,
+            "end": 252.56,
+            "text": " Because you can come here and flip it"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 252.56,
+            "end": 256.56,
+            "text": " and see it as a resource."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 256.8,
+            "end": 258.96,
+            "text": " So, if you are missing something or you want to learn something new"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 258.96,
+            "end": 260.32,
+            "text": " or you already know something,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 260.32,
+            "end": 263.84,
+            "text": " you want to convert it into a concrete understanding,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 263.84,
+            "end": 266.48,
+            "text": " then this playlist will help you a lot for such things."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 266.48,
+            "end": 267.2,
+            "text": " So, in short,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 267.2,
+            "end": 268.56,
+            "text": " all the people on my channel,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 268.56,
+            "end": 270.0,
+            "text": " students, professionals, whoever they are,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 270.88,
+            "end": 272.8,
+            "text": " I think this is going to help everyone a lot."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 272.8,
+            "end": 276.8,
+            "text": " And I will try to be very honest while making these videos."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 276.8,
+            "end": 279.12,
+            "text": " I will try to put all the effort that I can put."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 279.12,
+            "end": 279.76,
+            "text": " Okay."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 279.76,
+            "end": 280.8,
+            "text": " So, yeah."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 280.8,
+            "end": 282.88,
+            "text": " This is the announcement that I was planning to make."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 283.92,
+            "end": 284.42,
+            "text": " Now,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 284.98,
+            "end": 286.90000000000003,
+            "text": " I'm not going to waste any time."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 286.90000000000003,
+            "end": 288.66,
+            "text": " I'm going to start today only."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 288.66,
+            "end": 290.90000000000003,
+            "text": " Today, we are going to cover the first topic."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 292.02000000000004,
+            "end": 293.06,
+            "text": " What is machine learning?"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 293.06,
+            "end": 293.62,
+            "text": " Okay."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 293.62,
+            "end": 295.62,
+            "text": " I know a lot of people already know."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 295.62,
+            "end": 298.5,
+            "text": " But still, I want to start from scratch."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 298.5,
+            "end": 300.1,
+            "text": " So, let's cover this topic."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 300.1,
+            "end": 301.14,
+            "text": " What is machine learning?"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 301.70000000000005,
+            "end": 303.38,
+            "text": " So, let's discuss what is machine learning."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 304.1,
+            "end": 306.02000000000004,
+            "text": " We'll start with a formal definition."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 306.02000000000004,
+            "end": 307.46000000000004,
+            "text": " According to definition,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 307.46000000000004,
+            "end": 309.86,
+            "text": " machine learning is a field of computer science"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 309.86,
+            "end": 311.86,
+            "text": " that uses statistical techniques"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 311.86,
+            "end": 314.1,
+            "text": " to give computer systems the ability"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 314.1,
+            "end": 315.38,
+            "text": " to learn with data"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 315.38,
+            "end": 317.3,
+            "text": " without being explicitly programmed."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 317.94,
+            "end": 318.44,
+            "text": " So,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 319.46000000000004,
+            "end": 321.06,
+            "text": " if you talk in simpler words,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 321.78000000000003,
+            "end": 324.5,
+            "text": " machine learning is all about learning from data."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 324.5,
+            "end": 325.14000000000004,
+            "text": " Okay."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 325.14000000000004,
+            "end": 325.64000000000004,
+            "text": " So,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 326.18,
+            "end": 329.14000000000004,
+            "text": " there's a term in this definition called explicit programming."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 329.14000000000004,
+            "end": 331.06,
+            "text": " So, what is explicit programming?"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 331.06,
+            "end": 335.38,
+            "text": " Where you write a code for every scenario."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 335.38,
+            "end": 337.46000000000004,
+            "text": " To handle that scenario, you write a code."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 337.46000000000004,
+            "end": 337.94,
+            "text": " Right."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 337.94,
+            "end": 339.70000000000005,
+            "text": " But in machine learning, you don't do that."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 339.70000000000005,
+            "end": 342.26000000000005,
+            "text": " What you do is, you have got some data."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 342.26000000000005,
+            "end": 343.62,
+            "text": " You have got an algorithm."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 343.7,
+            "end": 347.46,
+            "text": " And you tell that algorithm to rotate on that data"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 347.46,
+            "end": 350.26,
+            "text": " and draw patterns between input and output."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 350.26,
+            "end": 352.34000000000003,
+            "text": " And as soon as you get to know those patterns,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 352.9,
+            "end": 355.86,
+            "text": " we give that algorithm new data, input data."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 355.86,
+            "end": 357.62,
+            "text": " And it gives us the output."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 357.62,
+            "end": 359.54,
+            "text": " So, if you look at this float diagram,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 359.54,
+            "end": 360.42,
+            "text": " here you can see,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 360.42,
+            "end": 362.82,
+            "text": " if you go above conventional programming,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 362.82,
+            "end": 364.1,
+            "text": " then what you do there is,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 364.1,
+            "end": 365.78000000000003,
+            "text": " you write a program"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 365.78000000000003,
+            "end": 367.62,
+            "text": " whose logic you are creating."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 367.62,
+            "end": 368.26,
+            "text": " Okay."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 368.26,
+            "end": 370.26,
+            "text": " And then you give some input to that program."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 370.26,
+            "end": 372.66,
+            "text": " And you get your output."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 372.66,
+            "end": 374.74,
+            "text": " But in machine learning, things are different."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 374.74,
+            "end": 377.06,
+            "text": " What you do is, you provide some data."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 377.06,
+            "end": 380.58000000000004,
+            "text": " In that data, you are giving input and output."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 380.58000000000004,
+            "end": 381.86,
+            "text": " But you haven't written any program."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 381.86,
+            "end": 383.3,
+            "text": " You haven't written any logic."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 383.3,
+            "end": 386.02000000000004,
+            "text": " That logic is automatically generated"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 386.02000000000004,
+            "end": 387.86,
+            "text": " from your machine learning algorithm."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 387.86,
+            "end": 388.5,
+            "text": " Okay."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 388.5,
+            "end": 389.78000000000003,
+            "text": " So, the good part is,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 390.5,
+            "end": 392.42,
+            "text": " that you don't have to write code"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 392.42,
+            "end": 395.62,
+            "text": " for each and every condition case."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 395.62,
+            "end": 398.42,
+            "text": " That automatically machine learning algorithm handles it."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 398.42,
+            "end": 400.02000000000004,
+            "text": " Like, I'll give you one example."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 400.02000000000004,
+            "end": 402.02000000000004,
+            "text": " Let's say, you have written a program."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 402.02,
+            "end": 403.7,
+            "text": " And you want to add two numbers."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 403.7,
+            "end": 404.26,
+            "text": " Right."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 404.26,
+            "end": 406.97999999999996,
+            "text": " So, whenever you give two numbers to that program,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 406.97999999999996,
+            "end": 410.02,
+            "text": " it will give you addition as in sum."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 410.02,
+            "end": 411.85999999999996,
+            "text": " But in machine learning, what you do is,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 411.85999999999996,
+            "end": 414.65999999999997,
+            "text": " you provide data."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 414.65999999999997,
+            "end": 416.5,
+            "text": " You will give an excel file"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 416.5,
+            "end": 420.26,
+            "text": " where you are giving different numbers and their sum in rows."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 420.26,
+            "end": 420.82,
+            "text": " Okay."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 420.82,
+            "end": 422.5,
+            "text": " Now, as soon as the machine learning algorithm"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 422.5,
+            "end": 425.62,
+            "text": " will train on that data,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 425.62,
+            "end": 428.65999999999997,
+            "text": " it will realize that the pattern is addition."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 428.65999999999997,
+            "end": 429.53999999999996,
+            "text": " So, in the future,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 429.54,
+            "end": 433.22,
+            "text": " if you give two numbers, four numbers or ten numbers,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 433.22,
+            "end": 436.02000000000004,
+            "text": " your machine learning algorithm knows that it has to add."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 436.02000000000004,
+            "end": 437.78000000000003,
+            "text": " It will add all of them and give you."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 437.78000000000003,
+            "end": 439.94,
+            "text": " Whereas, in a program that you have written,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 439.94,
+            "end": 441.78000000000003,
+            "text": " which can add two numbers,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 441.78000000000003,
+            "end": 445.54,
+            "text": " if you give three numbers, four numbers or more than that,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 445.54,
+            "end": 446.74,
+            "text": " that program won't work"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 446.74,
+            "end": 448.42,
+            "text": " because it is explicitly coded"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 448.42,
+            "end": 450.58000000000004,
+            "text": " to perform the sum of two numbers."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 450.58000000000004,
+            "end": 452.02000000000004,
+            "text": " And that is the main difference, guys."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 452.02000000000004,
+            "end": 455.38,
+            "text": " I hope you are understanding from this whole example"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 455.38,
+            "end": 459.22,
+            "text": " that why machine learning has become so powerful in the industry today."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 459.94000000000005,
+            "end": 463.14000000000004,
+            "text": " So, now that we know what machine learning is,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 464.74,
+            "end": 468.34000000000003,
+            "text": " let's also discuss when machine learning is useful."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 468.90000000000003,
+            "end": 469.3,
+            "text": " Okay."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 469.3,
+            "end": 472.1,
+            "text": " So, now let's discuss in which scenarios"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 472.1,
+            "end": 474.1,
+            "text": " machine learning can be used"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 474.1,
+            "end": 478.42,
+            "text": " and it is more useful than native, normal software development."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 478.42,
+            "end": 480.5,
+            "text": " So, I will provide you three scenarios."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 480.5,
+            "end": 482.42,
+            "text": " And to be honest, there are more scenarios than this."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 482.42,
+            "end": 484.98,
+            "text": " But these three scenarios seem most important to me."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 484.98,
+            "end": 492.98,
+            "text": " First scenario is that you cannot write cases for everything."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 492.98,
+            "end": 495.3,
+            "text": " Machine learning will help you in such scenarios."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 495.3,
+            "end": 496.58000000000004,
+            "text": " I will give you one scenario."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 496.58000000000004,
+            "end": 499.78000000000003,
+            "text": " Let's say you are trying to build an email spam classifier"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 500.34000000000003,
+            "end": 504.5,
+            "text": " which can tell a given email whether it is spam or not."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 504.5,
+            "end": 505.22,
+            "text": " Okay."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 505.22,
+            "end": 507.38,
+            "text": " Now, if someone tells you as a software developer,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 507.38,
+            "end": 512.5,
+            "text": " you have to write a program which can classify an email into spam or not spam."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 512.5,
+            "end": 513.78,
+            "text": " So, what will you do?"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 513.78,
+            "end": 515.54,
+            "text": " You will pick up a lot of emails."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 516.3399999999999,
+            "end": 520.02,
+            "text": " And obviously, you will have information whether that email is spam or not."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 520.02,
+            "end": 522.42,
+            "text": " And you will try to create patterns there."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 522.42,
+            "end": 525.86,
+            "text": " That if more than three times the word discount is being used"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 525.86,
+            "end": 527.78,
+            "text": " or the word sale is being used"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 527.78,
+            "end": 529.22,
+            "text": " or the word awesome is being used"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 529.22,
+            "end": 530.42,
+            "text": " or there are a lot of pictures."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 530.98,
+            "end": 534.66,
+            "text": " So, for every type of condition, by putting an if,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 534.66,
+            "end": 537.22,
+            "text": " you will create a long list of if-else statements."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 537.22,
+            "end": 539.6999999999999,
+            "text": " And that will be your program to identify"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 540.42,
+            "end": 543.54,
+            "text": " whether that particular incoming email is spam or not."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 544.3399999999999,
+            "end": 548.0999999999999,
+            "text": " But let's say, you wrote in your program that if more than three times"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 550.02,
+            "end": 554.02,
+            "text": " huge, huge as in huge discount, huge word is used,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 554.66,
+            "end": 557.06,
+            "text": " so you will label that email to be spam."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 557.78,
+            "end": 561.3,
+            "text": " Now, somehow, companies, advertising companies got to know"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 561.3,
+            "end": 564.74,
+            "text": " that your email client, like Gmail,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 564.74,
+            "end": 568.9,
+            "text": " there is a code written that if you write huge more than three times,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 569.4599999999999,
+            "end": 572.5799999999999,
+            "text": " then it automatically goes into spam."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 572.58,
+            "end": 574.5,
+            "text": " So, what advertising companies can do is,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 574.5,
+            "end": 578.9000000000001,
+            "text": " they can, instead of writing huge, they can write big or massive."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 579.86,
+            "end": 583.14,
+            "text": " Now, your program will not be able to pick this condition"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 583.14,
+            "end": 585.38,
+            "text": " and it will not come in spam."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 586.26,
+            "end": 587.38,
+            "text": " So, what you have to do is,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 587.38,
+            "end": 590.5,
+            "text": " you have to come back and change the logic of your code."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 590.5,
+            "end": 593.94,
+            "text": " You have to change the condition of that if to handle a new scenario."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 593.94,
+            "end": 596.26,
+            "text": " But again, if advertising companies get to know again,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 596.26,
+            "end": 598.1,
+            "text": " they can do some more experiments."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 598.1,
+            "end": 602.1800000000001,
+            "text": " So, in short, you have to come back again and again and change the logic of your code"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 602.26,
+            "end": 605.3,
+            "text": " to make sure that your program always works."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 605.3,
+            "end": 606.8199999999999,
+            "text": " This does not happen in machine learning."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 606.8199999999999,
+            "end": 609.38,
+            "text": " In machine learning, since you are learning from data,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 609.38,
+            "end": 610.9,
+            "text": " if there are changes in the data,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 610.9,
+            "end": 613.54,
+            "text": " then your logic also starts changing automatically."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 613.54,
+            "end": 615.38,
+            "text": " And that is the beauty of machine learning,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 615.38,
+            "end": 618.7399999999999,
+            "text": " that you have to write just one program, just one algorithm,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 618.7399999999999,
+            "end": 621.3,
+            "text": " and everything will be handled by that algorithm."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 622.26,
+            "end": 625.14,
+            "text": " One more scenario where machine learning is useful"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 625.14,
+            "end": 628.18,
+            "text": " in comparison to normal traditional software programming."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 628.18,
+            "end": 629.06,
+            "text": " I will give you one example."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 629.6999999999999,
+            "end": 631.3,
+            "text": " Something so difficult,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 631.3,
+            "end": 633.78,
+            "text": " where you cannot write cases"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 633.78,
+            "end": 637.06,
+            "text": " because there will be so many cases that you cannot even think of."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 637.06,
+            "end": 638.7399999999999,
+            "text": " Like image classification."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 638.7399999999999,
+            "end": 642.0999999999999,
+            "text": " Let's say you want to classify dogs."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 642.0999999999999,
+            "end": 643.6999999999999,
+            "text": " Is there a dog in a picture or not?"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 643.6999999999999,
+            "end": 644.3399999999999,
+            "text": " Right."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 644.3399999999999,
+            "end": 647.2199999999999,
+            "text": " Now, there are thousands of breeds of dogs"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 647.2199999999999,
+            "end": 648.7399999999999,
+            "text": " which are seen very differently."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 648.7399999999999,
+            "end": 651.38,
+            "text": " Some dogs look very big, some are very small."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 651.38,
+            "end": 652.66,
+            "text": " There is a lot of difference in colors."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 653.3,
+            "end": 654.9799999999999,
+            "text": " There is a lot of difference in ears."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 654.9799999999999,
+            "end": 658.26,
+            "text": " In many ways, dogs are different in different breeds."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 658.26,
+            "end": 658.8199999999999,
+            "text": " Right."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 658.82,
+            "end": 662.4200000000001,
+            "text": " Now, if you are told that you have to create a program"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 662.4200000000001,
+            "end": 666.1800000000001,
+            "text": " which can tell by looking at the image whether there is a dog or not."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 666.98,
+            "end": 669.62,
+            "text": " Can you think how many cases you will have to write"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 669.62,
+            "end": 673.3000000000001,
+            "text": " to incorporate each and every dog breed?"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 673.3000000000001,
+            "end": 674.5,
+            "text": " You cannot do so."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 674.5,
+            "end": 675.5400000000001,
+            "text": " You cannot do it."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 676.1,
+            "end": 678.34,
+            "text": " Here you will have to adopt the same way"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 678.34,
+            "end": 681.5400000000001,
+            "text": " in which we human beings learn to identify dogs."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 681.5400000000001,
+            "end": 682.6600000000001,
+            "text": " What is that way?"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 682.6600000000001,
+            "end": 684.2600000000001,
+            "text": " We have been shown since childhood."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 684.2600000000001,
+            "end": 685.3800000000001,
+            "text": " Our parents show us."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 685.3800000000001,
+            "end": 686.4200000000001,
+            "text": " See, that is a dog."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 686.4200000000001,
+            "end": 687.3800000000001,
+            "text": " That is not a dog."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 687.3800000000001,
+            "end": 688.1,
+            "text": " That is a cat."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 688.1,
+            "end": 688.5,
+            "text": " Right."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 688.74,
+            "end": 691.38,
+            "text": " So, our brain tag things mentally."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 691.38,
+            "end": 691.94,
+            "text": " Right."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 691.94,
+            "end": 693.46,
+            "text": " It keeps learning from data."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 693.46,
+            "end": 696.98,
+            "text": " So, this is also a scenario where you cannot write programs"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 696.98,
+            "end": 700.18,
+            "text": " by using software development, native software development."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 700.18,
+            "end": 702.18,
+            "text": " You will have to use machine learning."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 702.18,
+            "end": 702.82,
+            "text": " Okay."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 702.82,
+            "end": 706.02,
+            "text": " One more important use case of machine learning is data mining."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 706.02,
+            "end": 706.58,
+            "text": " Okay."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 706.58,
+            "end": 707.7,
+            "text": " So, what is data mining?"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 707.7,
+            "end": 708.18,
+            "text": " I will tell you."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 708.82,
+            "end": 711.7,
+            "text": " Sometimes, I mean, what is data analysis?"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 711.7,
+            "end": 712.5,
+            "text": " Let's discuss that first."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 712.5,
+            "end": 715.7,
+            "text": " So, data analysis is a process where you find patterns"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 715.7,
+            "end": 718.82,
+            "text": " or you look for hidden information."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 718.82,
+            "end": 719.0600000000001,
+            "text": " Right."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 719.0600000000001,
+            "end": 720.4200000000001,
+            "text": " By plotting graphs and all."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 720.4200000000001,
+            "end": 720.74,
+            "text": " Right."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 720.74,
+            "end": 722.1,
+            "text": " That is data analysis."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 722.1,
+            "end": 725.7,
+            "text": " But sometimes, some information is very hidden"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 725.7,
+            "end": 728.5,
+            "text": " which cannot be seen by just plotting graphs."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 728.5,
+            "end": 729.38,
+            "text": " I will give you one scenario."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 730.1,
+            "end": 732.1,
+            "text": " For example, by looking at the email,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 732.1,
+            "end": 733.7,
+            "text": " by reading only the email content,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 733.7,
+            "end": 736.98,
+            "text": " I may not be able to find out"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 736.98,
+            "end": 738.6600000000001,
+            "text": " which keywords are there"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 738.6600000000001,
+            "end": 742.6600000000001,
+            "text": " because of which an email becomes spam."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 742.6600000000001,
+            "end": 744.0200000000001,
+            "text": " So, if I want to find out this thing,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 744.0200000000001,
+            "end": 744.6600000000001,
+            "text": " then what will I do?"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 744.66,
+            "end": 746.18,
+            "text": " I will do data mining."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 746.18,
+            "end": 747.78,
+            "text": " What do you do in data mining?"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 747.78,
+            "end": 751.54,
+            "text": " By applying a machine learning algorithm on a data,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 752.66,
+            "end": 754.5,
+            "text": " you create a prediction model."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 754.5,
+            "end": 754.8199999999999,
+            "text": " Okay."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 754.8199999999999,
+            "end": 756.3399999999999,
+            "text": " Like email spam classifier."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 756.3399999999999,
+            "end": 756.8199999999999,
+            "text": " Right."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 756.8199999999999,
+            "end": 757.6999999999999,
+            "text": " Now, what can you do?"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 757.6999999999999,
+            "end": 759.2199999999999,
+            "text": " You can come back and see"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 759.2199999999999,
+            "end": 762.5799999999999,
+            "text": " what patterns your machine learning model has picked."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 762.5799999999999,
+            "end": 762.98,
+            "text": " Okay."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 762.98,
+            "end": 764.9,
+            "text": " I mean, if a huge word is coming five times"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 764.9,
+            "end": 766.1,
+            "text": " or more than that,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 766.1,
+            "end": 768.42,
+            "text": " or if its probability is to come this much in the mail,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 768.42,
+            "end": 769.6999999999999,
+            "text": " then you are calling it spam."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 769.6999999999999,
+            "end": 771.6999999999999,
+            "text": " If it is coming this much, then you are not calling it spam."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 771.6999999999999,
+            "end": 773.54,
+            "text": " So, after doing machine learning,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 774.26,
+            "end": 775.86,
+            "text": " the information you have,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 776.5,
+            "end": 779.14,
+            "text": " if you can get something important out of it,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 779.14,
+            "end": 780.02,
+            "text": " about your data,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 780.02,
+            "end": 781.78,
+            "text": " that thing is known as data mining."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 781.78,
+            "end": 783.06,
+            "text": " So, what happens a lot of times is"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 783.06,
+            "end": 786.98,
+            "text": " that to find out the hidden patterns,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 787.54,
+            "end": 789.3,
+            "text": " to do that kind of data analysis,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 789.3,
+            "end": 791.14,
+            "text": " you implement machine learning."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 791.14,
+            "end": 792.98,
+            "text": " And this thing is called data mining."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 792.98,
+            "end": 795.78,
+            "text": " So, again, machine learning is a very important thing"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 795.78,
+            "end": 796.74,
+            "text": " to do data mining."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 796.74,
+            "end": 797.2199999999999,
+            "text": " Okay."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 797.2199999999999,
+            "end": 798.42,
+            "text": " So, in these two, three, four cases,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 798.42,
+            "end": 799.62,
+            "text": " I guess you are understanding"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 799.62,
+            "end": 802.02,
+            "text": " why machine learning is so important"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 802.02,
+            "end": 804.5,
+            "text": " and why it has suddenly spread all over the world."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 804.5,
+            "end": 805.14,
+            "text": " Okay."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 805.14,
+            "end": 807.78,
+            "text": " So, I wanted to share this with you."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 807.78,
+            "end": 809.06,
+            "text": " Next, we will discuss"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 810.8199999999999,
+            "end": 813.22,
+            "text": " I mean, what is the history of machine learning?"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 813.22,
+            "end": 814.9,
+            "text": " I mean, we should also know this a little bit."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 814.9,
+            "end": 817.6999999999999,
+            "text": " If we are going to start learning a new technology,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 817.6999999999999,
+            "end": 819.38,
+            "text": " we should learn what is its history."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 819.38,
+            "end": 820.1,
+            "text": " Okay."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 820.1,
+            "end": 821.62,
+            "text": " So, if you talk about history,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 823.22,
+            "end": 825.22,
+            "text": " I personally think that the history of machine learning"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 825.78,
+            "end": 829.38,
+            "text": " is very much like Nawazuddin Siddiqui."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 829.86,
+            "end": 831.86,
+            "text": " I hope you know Nawazuddin Siddiqui."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 831.86,
+            "end": 832.9,
+            "text": " He is a great actor, right?"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 833.62,
+            "end": 835.14,
+            "text": " Just like Nawazuddin Siddiqui,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 836.02,
+            "end": 839.78,
+            "text": " machine learning had come into the industry long ago."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 839.78,
+            "end": 842.66,
+            "text": " Just like Nawazuddin Siddiqui is in the industry for a long time."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 842.66,
+            "end": 845.46,
+            "text": " I mean, I remember I saw him in Munna Bhai MBBS,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 846.02,
+            "end": 848.1,
+            "text": " I saw him playing a very small role."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 848.1,
+            "end": 849.54,
+            "text": " He was playing the role of a thief."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 849.54,
+            "end": 850.1,
+            "text": " Just like that,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 850.1,
+            "end": 852.58,
+            "text": " machine learning has been in the industry for the last 40-50 years."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 854.1,
+            "end": 855.54,
+            "text": " But whenever that concrete,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 856.58,
+            "end": 857.22,
+            "text": " what is it called?"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 858.1800000000001,
+            "end": 860.1,
+            "text": " Important technology could not be made."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 860.1,
+            "end": 861.46,
+            "text": " Until very recent,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 861.46,
+            "end": 861.94,
+            "text": " those are"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 863.3000000000001,
+            "end": 865.7,
+            "text": " Machine learning could be made only after 2010,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 865.7,
+            "end": 867.46,
+            "text": " which is machine learning today."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 867.46,
+            "end": 867.7,
+            "text": " Okay."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 867.7,
+            "end": 868.82,
+            "text": " Just like Nawazuddin Siddiqui,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 868.82,
+            "end": 870.98,
+            "text": " who was very successful recently."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 870.98,
+            "end": 873.14,
+            "text": " So, if you talk about Nawazuddin Siddiqui,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 873.14,
+            "end": 874.74,
+            "text": " what can be the reason for its success?"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 875.3000000000001,
+            "end": 877.62,
+            "text": " That recently these OTT platforms came,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 878.5,
+            "end": 883.0600000000001,
+            "text": " your audiences started preferring content-based cinema."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 883.0600000000001,
+            "end": 885.14,
+            "text": " So, a paradigm shift came, right?"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 885.22,
+            "end": 886.5,
+            "text": " Because of which,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 886.5,
+            "end": 890.26,
+            "text": " Nawazuddin Siddiqui is now one of the premium actors in our country."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 890.8199999999999,
+            "end": 894.02,
+            "text": " Same interesting things happened with machine learning."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 894.02,
+            "end": 896.26,
+            "text": " All the theory, all the maths,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 896.26,
+            "end": 897.78,
+            "text": " was there from a long time."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 897.78,
+            "end": 899.86,
+            "text": " Researchers were working from a long time."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 900.5,
+            "end": 902.74,
+            "text": " But machine learning was not that famous."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 902.74,
+            "end": 907.38,
+            "text": " Because the problem was that machine learning needs data to do its work."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 908.02,
+            "end": 909.86,
+            "text": " Which we discussed first."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 909.86,
+            "end": 911.62,
+            "text": " Unfortunately, at that time,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 911.62,
+            "end": 912.74,
+            "text": " gathering data"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 913.22,
+            "end": 916.9,
+            "text": " and labeling it was quite tedious."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 916.9,
+            "end": 918.5,
+            "text": " Second problem was hardware."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 918.5,
+            "end": 920.26,
+            "text": " If you can get data,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 920.26,
+            "end": 921.86,
+            "text": " you didn't have such hardware,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 921.86,
+            "end": 922.98,
+            "text": " such a machine,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 923.54,
+            "end": 927.78,
+            "text": " which could run those algorithms on that much data."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 928.34,
+            "end": 929.78,
+            "text": " After 2010,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 929.78,
+            "end": 931.78,
+            "text": " the evolution of the internet,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 931.78,
+            "end": 933.46,
+            "text": " the evolution of the smartphone,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 933.46,
+            "end": 935.54,
+            "text": " solved both these problems."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 935.54,
+            "end": 938.5,
+            "text": " We are generating data very fast."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 938.5,
+            "end": 939.62,
+            "text": " You can see your own life."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 939.62,
+            "end": 940.9,
+            "text": " From waking up in the morning,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 940.9,
+            "end": 942.58,
+            "text": " to sleeping in the evening,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 942.58,
+            "end": 944.6600000000001,
+            "text": " you are generating a lot of data alone."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 944.6600000000001,
+            "end": 948.0200000000001,
+            "text": " 4 billion people like you use the internet on earth."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 948.0200000000001,
+            "end": 950.0200000000001,
+            "text": " Imagine how much data is being generated daily."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 950.58,
+            "end": 951.38,
+            "text": " In fact,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 951.94,
+            "end": 952.74,
+            "text": " from the beginning,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 952.74,
+            "end": 954.34,
+            "text": " since the time human beings came to earth,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 954.34,
+            "end": 955.5400000000001,
+            "text": " from then till 2015,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 955.5400000000001,
+            "end": 957.62,
+            "text": " the digital data that was created,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 957.62,
+            "end": 958.82,
+            "text": " that much data,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 958.82,
+            "end": 962.0200000000001,
+            "text": " we created again in 2016, within one year."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 962.0200000000001,
+            "end": 965.0600000000001,
+            "text": " That is the speed at which we are generating data."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 965.0600000000001,
+            "end": 969.0600000000001,
+            "text": " So, this huge amount of data is actually aiding the growth of machine learning."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 969.62,
+            "end": 970.58,
+            "text": " Second thing,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 970.58,
+            "end": 971.5400000000001,
+            "text": " hardware."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 971.54,
+            "end": 973.2199999999999,
+            "text": " If you talk about today's date,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 973.2199999999999,
+            "end": 977.06,
+            "text": " today you have 12 GB of RAM in your pocket,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 977.06,
+            "end": 979.6999999999999,
+            "text": " you have GPUs in your pocket,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 979.6999999999999,
+            "end": 983.4599999999999,
+            "text": " which the previous research scientists could not get."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 983.4599999999999,
+            "end": 984.5,
+            "text": " At that time,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 984.5,
+            "end": 987.38,
+            "text": " even 128 MB RAM was a big deal."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 987.38,
+            "end": 989.06,
+            "text": " But today,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 989.06,
+            "end": 990.66,
+            "text": " we have got good hardware,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 990.66,
+            "end": 991.86,
+            "text": " and good algorithms,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 991.86,
+            "end": 992.9,
+            "text": " and good data,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 992.9,
+            "end": 995.78,
+            "text": " because of which machine learning is enjoying its success."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 995.78,
+            "end": 996.66,
+            "text": " And to be honest,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 996.66,
+            "end": 998.0999999999999,
+            "text": " this is not going to stop now."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 998.0999999999999,
+            "end": 1000.02,
+            "text": " This curve will go up and up."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1000.66,
+            "end": 1001.22,
+            "text": " And that is why,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1001.22,
+            "end": 1001.6999999999999,
+            "text": " at this point,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1001.6999999999999,
+            "end": 1002.5,
+            "text": " there are a lot of jobs."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1004.02,
+            "end": 1005.14,
+            "text": " If you talk about jobs,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1006.02,
+            "end": 1006.8199999999999,
+            "text": " so,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1006.8199999999999,
+            "end": 1007.46,
+            "text": " at this point,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1007.46,
+            "end": 1008.74,
+            "text": " when people see,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1008.74,
+            "end": 1009.86,
+            "text": " there are so many jobs,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1009.86,
+            "end": 1010.98,
+            "text": " and getting such a good salary,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1010.98,
+            "end": 1014.5,
+            "text": " so, I want to do a little discussion that,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1015.06,
+            "end": 1015.78,
+            "text": " what do you think?"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1015.78,
+            "end": 1016.26,
+            "text": " Do you think,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1016.98,
+            "end": 1018.02,
+            "text": " the success that is there now,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1018.02,
+            "end": 1019.62,
+            "text": " the speed at which machine learning is growing,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1019.62,
+            "end": 1022.02,
+            "text": " the kind of salaries that are being given in the industry,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1022.02,
+            "end": 1023.62,
+            "text": " will such salaries always be given?"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1024.34,
+            "end": 1025.62,
+            "text": " The answer is no."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1025.62,
+            "end": 1027.1399999999999,
+            "text": " This is pure economics, guys."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1027.7,
+            "end": 1029.7,
+            "text": " When Java came in the new market,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1029.94,
+            "end": 1031.38,
+            "text": " very few people knew Java."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1031.94,
+            "end": 1033.54,
+            "text": " But companies needed Java."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1033.54,
+            "end": 1034.3400000000001,
+            "text": " Because,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1034.3400000000001,
+            "end": 1035.46,
+            "text": " in companies,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1035.46,
+            "end": 1036.98,
+            "text": " the competition of other companies,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1036.98,
+            "end": 1038.5800000000002,
+            "text": " they were implementing Java."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1038.5800000000002,
+            "end": 1039.54,
+            "text": " So, as a company,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1039.54,
+            "end": 1041.06,
+            "text": " I also needed Java."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1041.06,
+            "end": 1042.5,
+            "text": " In my software."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1042.5,
+            "end": 1043.22,
+            "text": " Okay?"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1043.22,
+            "end": 1043.78,
+            "text": " So,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1043.78,
+            "end": 1045.6200000000001,
+            "text": " for that, I had to hire people."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1045.6200000000001,
+            "end": 1047.6200000000001,
+            "text": " And when I am hiring in the market,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1047.6200000000001,
+            "end": 1048.42,
+            "text": " then I am realizing that,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1048.42,
+            "end": 1050.66,
+            "text": " there is not much talent in the market."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1050.66,
+            "end": 1052.18,
+            "text": " So, for the available talent,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1052.18,
+            "end": 1054.66,
+            "text": " a lot of companies are fighting for it."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1054.66,
+            "end": 1055.3,
+            "text": " So, obviously,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1055.3,
+            "end": 1056.18,
+            "text": " the salary of that talent,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1056.18,
+            "end": 1057.14,
+            "text": " that resource,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1057.14,
+            "end": 1058.26,
+            "text": " that human being,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1058.26,
+            "end": 1059.22,
+            "text": " has increased."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1059.22,
+            "end": 1060.5,
+            "text": " Simple economics."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1060.5,
+            "end": 1060.98,
+            "text": " But,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1060.98,
+            "end": 1061.38,
+            "text": " now,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1061.38,
+            "end": 1063.46,
+            "text": " the same thing is happening in machine learning, by the way."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1063.46,
+            "end": 1063.7,
+            "text": " That,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1063.7,
+            "end": 1064.34,
+            "text": " now,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1064.34,
+            "end": 1066.5,
+            "text": " machine learning is not being taught in colleges."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1066.5,
+            "end": 1066.98,
+            "text": " And,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1066.98,
+            "end": 1067.46,
+            "text": " even now,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1067.46,
+            "end": 1069.3,
+            "text": " a lot of engineers don't know machine learning."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1069.3,
+            "end": 1070.82,
+            "text": " Which is slowly changing."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1070.82,
+            "end": 1071.14,
+            "text": " Now,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1071.14,
+            "end": 1072.26,
+            "text": " what is happening because of this is that,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1072.26,
+            "end": 1074.5,
+            "text": " every time companies,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1074.5,
+            "end": 1076.42,
+            "text": " they go to a college,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1076.42,
+            "end": 1077.78,
+            "text": " they find only,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1077.78,
+            "end": 1079.6200000000001,
+            "text": " 5% or 10% students,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1079.6200000000001,
+            "end": 1080.9,
+            "text": " they know machine learning."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1080.9,
+            "end": 1081.7,
+            "text": " And for that,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1081.7,
+            "end": 1082.5,
+            "text": " they have to fight."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1082.5,
+            "end": 1082.9,
+            "text": " So,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1082.9,
+            "end": 1083.78,
+            "text": " the salary increases."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1083.78,
+            "end": 1084.26,
+            "text": " Right?"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1084.26,
+            "end": 1084.66,
+            "text": " But,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1084.66,
+            "end": 1086.02,
+            "text": " what will happen slowly is that,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1086.02,
+            "end": 1087.6200000000001,
+            "text": " by increasing the salaries,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1087.6200000000001,
+            "end": 1088.58,
+            "text": " uh,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1088.58,
+            "end": 1089.78,
+            "text": " a kind of,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1089.78,
+            "end": 1091.06,
+            "text": " uh,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1091.06,
+            "end": 1092.5,
+            "text": " overall impact is being created that,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1092.5,
+            "end": 1093.9399999999998,
+            "text": " this is a very powerful technology,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1093.9399999999998,
+            "end": 1095.3799999999999,
+            "text": " it has a lot of money,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1095.3799999999999,
+            "end": 1097.6999999999998,
+            "text": " and a lot of people are writing about it,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1097.6999999999998,
+            "end": 1098.58,
+            "text": " talking about it."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1098.58,
+            "end": 1099.3,
+            "text": " Because of which,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1099.3,
+            "end": 1100.34,
+            "text": " what is happening is that,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1100.34,
+            "end": 1102.34,
+            "text": " a buzz is being created."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1102.34,
+            "end": 1103.86,
+            "text": " And because of that buzz being created,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1103.86,
+            "end": 1106.34,
+            "text": " a lot of people are starting to study machine learning."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1106.34,
+            "end": 1108.82,
+            "text": " And when a lot of people are starting to study machine learning,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1108.82,
+            "end": 1109.78,
+            "text": " then over the years,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1109.78,
+            "end": 1111.1399999999999,
+            "text": " in the next 5-10 years,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1111.1399999999999,
+            "end": 1112.34,
+            "text": " what will happen is that,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1112.34,
+            "end": 1114.1,
+            "text": " everyone will start knowing machine learning."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1114.1,
+            "end": 1114.5,
+            "text": " At least,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1114.5,
+            "end": 1116.8999999999999,
+            "text": " a lot of the population will start knowing machine learning."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1116.9,
+            "end": 1117.46,
+            "text": " Like today,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1117.46,
+            "end": 1118.74,
+            "text": " in the case of Java."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1118.74,
+            "end": 1119.6200000000001,
+            "text": " And once,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1119.6200000000001,
+            "end": 1121.6200000000001,
+            "text": " a lot of people will start knowing machine learning,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1121.6200000000001,
+            "end": 1123.3000000000002,
+            "text": " those salaries will be normalized."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1123.3000000000002,
+            "end": 1123.94,
+            "text": " Because now,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1123.94,
+            "end": 1125.5400000000002,
+            "text": " companies will have an option,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1125.5400000000002,
+            "end": 1126.66,
+            "text": " if they don't want to hire this,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1126.66,
+            "end": 1128.18,
+            "text": " then they have to hire someone else."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1128.18,
+            "end": 1128.74,
+            "text": " And,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1128.74,
+            "end": 1129.7800000000002,
+            "text": " that is why they won't pay,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1130.5,
+            "end": 1132.42,
+            "text": " that much of salary,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1132.42,
+            "end": 1132.66,
+            "text": " uh,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1132.66,
+            "end": 1134.3400000000001,
+            "text": " which they are currently giving to,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1134.3400000000001,
+            "end": 1135.38,
+            "text": " graduates or,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1135.38,
+            "end": 1135.7800000000002,
+            "text": " you know,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1135.7800000000002,
+            "end": 1137.14,
+            "text": " experienced candidates."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1137.14,
+            "end": 1137.7,
+            "text": " So,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1137.7,
+            "end": 1138.5,
+            "text": " the good part is that,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1138.5,
+            "end": 1139.94,
+            "text": " we are at a time right now,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1139.94,
+            "end": 1141.38,
+            "text": " learning machine learning,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1141.38,
+            "end": 1142.3400000000001,
+            "text": " which,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1142.3400000000001,
+            "end": 1143.5400000000002,
+            "text": " we are learning at the time of rising."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1143.5400000000002,
+            "end": 1145.14,
+            "text": " Any technology graph,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1145.14,
+            "end": 1145.8600000000001,
+            "text": " is like this."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1145.86,
+            "end": 1146.1799999999998,
+            "text": " Means,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1146.1799999999998,
+            "end": 1147.06,
+            "text": " first it goes up,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1147.06,
+            "end": 1148.1799999999998,
+            "text": " then it comes down."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1148.1799999999998,
+            "end": 1149.06,
+            "text": " The good part is that,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1149.06,
+            "end": 1149.78,
+            "text": " at this point,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1149.78,
+            "end": 1151.3799999999999,
+            "text": " the people who are learning machine learning,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1151.3799999999999,
+            "end": 1152.5,
+            "text": " and working in it,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1152.5,
+            "end": 1154.34,
+            "text": " we are on the rising curve."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1154.34,
+            "end": 1154.6599999999999,
+            "text": " And,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1154.6599999999999,
+            "end": 1155.3799999999999,
+            "text": " it's time right now,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1155.3799999999999,
+            "end": 1156.5,
+            "text": " I feel so."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1156.5,
+            "end": 1156.9799999999998,
+            "text": " And,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1156.9799999999998,
+            "end": 1158.8999999999999,
+            "text": " if we learn it right now,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1158.8999999999999,
+            "end": 1159.2199999999998,
+            "text": " then,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1159.2199999999998,
+            "end": 1160.58,
+            "text": " we will enjoy the same success,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1160.58,
+            "end": 1162.6599999999999,
+            "text": " that machine learning is enjoying currently."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1162.6599999999999,
+            "end": 1163.3799999999999,
+            "text": " Okay."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1163.3799999999999,
+            "end": 1163.6999999999998,
+            "text": " So,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1163.6999999999998,
+            "end": 1164.02,
+            "text": " yeah,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1164.02,
+            "end": 1165.1399999999999,
+            "text": " I know it's a big video,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1165.1399999999999,
+            "end": 1165.6999999999998,
+            "text": " but yeah,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1165.6999999999998,
+            "end": 1166.74,
+            "text": " this was the introduction,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1166.74,
+            "end": 1167.54,
+            "text": " that I wanted to,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1168.1,
+            "end": 1168.82,
+            "text": " uh,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1168.82,
+            "end": 1169.1399999999999,
+            "text": " take,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1169.9399999999998,
+            "end": 1170.8999999999999,
+            "text": " share with you."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1170.8999999999999,
+            "end": 1171.1399999999999,
+            "text": " Uh,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1171.1399999999999,
+            "end": 1172.1,
+            "text": " in the next video,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1172.1,
+            "end": 1174.02,
+            "text": " we'll cover one more important topic,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1174.02,
+            "end": 1175.3,
+            "text": " which is about beginners,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1176.34,
+            "end": 1177.78,
+            "text": " who have a lot of doubt,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1177.78,
+            "end": 1180.02,
+            "text": " what is the difference between AI,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1180.02,
+            "end": 1180.82,
+            "text": " ML,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1180.82,
+            "end": 1181.6999999999998,
+            "text": " and TL,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1181.6999999999998,
+            "end": 1182.26,
+            "text": " Deep Learning."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1182.26,
+            "end": 1182.6599999999999,
+            "text": " Okay."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1182.6599999999999,
+            "end": 1183.54,
+            "text": " We'll cover that next,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1183.54,
+            "end": 1183.86,
+            "text": " uh,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1184.6599999999999,
+            "end": 1185.4599999999998,
+            "text": " day,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1185.4599999999998,
+            "end": 1185.78,
+            "text": " which is,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1186.5,
+            "end": 1186.9799999999998,
+            "text": " tomorrow,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1186.9799999999998,
+            "end": 1187.78,
+            "text": " actually Monday."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1187.78,
+            "end": 1188.34,
+            "text": " Okay."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1188.34,
+            "end": 1188.82,
+            "text": " So,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1188.82,
+            "end": 1189.6999999999998,
+            "text": " yeah guys,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1189.6999999999998,
+            "end": 1190.8999999999999,
+            "text": " that's it for the video."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1190.8999999999999,
+            "end": 1192.34,
+            "text": " I hope you liked it."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1192.34,
+            "end": 1192.6599999999999,
+            "text": " Uh,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1192.6599999999999,
+            "end": 1194.58,
+            "text": " if you're planning to follow this entire,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1194.58,
+            "end": 1194.82,
+            "text": " uh,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1194.82,
+            "end": 1195.3,
+            "text": " series,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1195.3,
+            "end": 1196.58,
+            "text": " 100 days of ML,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1196.58,
+            "end": 1198.1799999999998,
+            "text": " please consider subscribing."
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1198.1799999999998,
+            "end": 1199.06,
+            "text": " Uh,"
+        },
+        {
+            "number": "5",
+            "title": "What is Machine Learning_ _ 100 Days of Machine Learning",
+            "start": 1199.06,
+            "end": 1199.6999999999998,
+            "text": " thanks for watching."
+        }
+    ],
+    "text": " Hey guys, welcome to my YouTube channel. In this video, I am going to make an announcement that I am going to create a new playlist for my YouTube channel. Okay. And I am going to call that playlist 100 days of machine learning. Okay. So, you might be thinking, yes, it sounds a bit interesting. But what is it? So, here's the thing. In the last few days, many people have messaged me from your side over WhatsApp and YouTube videos. That they were not able to find an end-to-end machine learning playlist on my channel. Okay. And that is true actually. If you go to my channel, you will find videos related to machine learning algorithms. I have made videos on machine learning algorithms. But a complete end-to-end playlist is not on my channel. Okay. So, I thought why not create an end-to-end machine learning playlist. Okay. So, that's the plan. In the next 100 days, I have planned that every day I will shoot and upload one video. And I have created a proper curriculum. Which based on my experience, my knowledge, I think will be more than sufficient to teach you intermediate level machine learning. Advance, to be honest, depends on you. But if you are a beginner or a little ahead of a beginner, then if you follow these 100 days, these videos, I hope you will learn machine learning at a good level. Now comes the question, what will be the topics in this playlist? What will be the topics that we will cover? Okay. So, I will tell you something about myself. When I started machine learning, my entire focus was on learning machine learning algorithms. Right. But gradually I realized, as I started learning, I read all the algorithms one by one, made some projects. Then I realized that actually in machine learning, you have to learn two things. You have to learn algorithms. You should know about algorithms. But at the same time, you should know the entire flow of how to do a machine learning project end to end. This is called the machine learning life cycle, product life cycle. And to be honest, beginners, especially they don't focus much on this thing. Beginners think that if you just know the algorithms of machine learning, then everything is fine. But it's not like that, guys. So, what I have planned is that in 100 days, I will start with the basics of machine learning. And I'll cover the entire flow of machine learning. So, if you want to do a machine learning project, then whatever possible problems you can face, on everything, on every topic, I'm going to shoot one video. And to be honest, in 100 days, we are covering 100 topics. I don't think anything will be left. Okay. So, mind you, we are not covering any algorithms here. We are not going to cover any of the algorithms. There is a separate playlist on my channel for algorithms already. So, if you ever want to learn about an algorithm, then you can go to that particular algorithm's playlist and watch the videos. But in this playlist, the 100 days of machine learning playlist, here we will learn techniques. Here we will learn flow. Here we will learn how to deploy things. We will learn how to perform imputation. How to do data pre-processing. How to do analysis. How to do model selection. How to do feature selection. These are very important things. What is bias, variance, trade-off? These are very important and subtle things that can make a machine learning engineer better than another machine learning engineer. We are going to cover those things here. Okay. So, I am working on the curriculum. To be honest, it is not complete yet. I will upload that curriculum in a few days. In fact, if you have a feedback that you should cover this topic too, you can share that with me. I will cover that too. But, I am thinking that in 100 days, I have to create a resource that is very meaningful for you. That is very meaningful for your machine learning journey. Okay. Now, you can ask the third question that for whom will this playlist be for? For whom is it targeted? So, to be honest, if you are a beginner, then this is for you. And even if you know intermediate machine learning, even then it could be a great resource for you. Because you can come here and flip it and see it as a resource. So, if you are missing something or you want to learn something new or you already know something, you want to convert it into a concrete understanding, then this playlist will help you a lot for such things. So, in short, all the people on my channel, students, professionals, whoever they are, I think this is going to help everyone a lot. And I will try to be very honest while making these videos. I will try to put all the effort that I can put. Okay. So, yeah. This is the announcement that I was planning to make. Now, I'm not going to waste any time. I'm going to start today only. Today, we are going to cover the first topic. What is machine learning? Okay. I know a lot of people already know. But still, I want to start from scratch. So, let's cover this topic. What is machine learning? So, let's discuss what is machine learning. We'll start with a formal definition. According to definition, machine learning is a field of computer science that uses statistical techniques to give computer systems the ability to learn with data without being explicitly programmed. So, if you talk in simpler words, machine learning is all about learning from data. Okay. So, there's a term in this definition called explicit programming. So, what is explicit programming? Where you write a code for every scenario. To handle that scenario, you write a code. Right. But in machine learning, you don't do that. What you do is, you have got some data. You have got an algorithm. And you tell that algorithm to rotate on that data and draw patterns between input and output. And as soon as you get to know those patterns, we give that algorithm new data, input data. And it gives us the output. So, if you look at this float diagram, here you can see, if you go above conventional programming, then what you do there is, you write a program whose logic you are creating. Okay. And then you give some input to that program. And you get your output. But in machine learning, things are different. What you do is, you provide some data. In that data, you are giving input and output. But you haven't written any program. You haven't written any logic. That logic is automatically generated from your machine learning algorithm. Okay. So, the good part is, that you don't have to write code for each and every condition case. That automatically machine learning algorithm handles it. Like, I'll give you one example. Let's say, you have written a program. And you want to add two numbers. Right. So, whenever you give two numbers to that program, it will give you addition as in sum. But in machine learning, what you do is, you provide data. You will give an excel file where you are giving different numbers and their sum in rows. Okay. Now, as soon as the machine learning algorithm will train on that data, it will realize that the pattern is addition. So, in the future, if you give two numbers, four numbers or ten numbers, your machine learning algorithm knows that it has to add. It will add all of them and give you. Whereas, in a program that you have written, which can add two numbers, if you give three numbers, four numbers or more than that, that program won't work because it is explicitly coded to perform the sum of two numbers. And that is the main difference, guys. I hope you are understanding from this whole example that why machine learning has become so powerful in the industry today. So, now that we know what machine learning is, let's also discuss when machine learning is useful. Okay. So, now let's discuss in which scenarios machine learning can be used and it is more useful than native, normal software development. So, I will provide you three scenarios. And to be honest, there are more scenarios than this. But these three scenarios seem most important to me. First scenario is that you cannot write cases for everything. Machine learning will help you in such scenarios. I will give you one scenario. Let's say you are trying to build an email spam classifier which can tell a given email whether it is spam or not. Okay. Now, if someone tells you as a software developer, you have to write a program which can classify an email into spam or not spam. So, what will you do? You will pick up a lot of emails. And obviously, you will have information whether that email is spam or not. And you will try to create patterns there. That if more than three times the word discount is being used or the word sale is being used or the word awesome is being used or there are a lot of pictures. So, for every type of condition, by putting an if, you will create a long list of if-else statements. And that will be your program to identify whether that particular incoming email is spam or not. But let's say, you wrote in your program that if more than three times huge, huge as in huge discount, huge word is used, so you will label that email to be spam. Now, somehow, companies, advertising companies got to know that your email client, like Gmail, there is a code written that if you write huge more than three times, then it automatically goes into spam. So, what advertising companies can do is, they can, instead of writing huge, they can write big or massive. Now, your program will not be able to pick this condition and it will not come in spam. So, what you have to do is, you have to come back and change the logic of your code. You have to change the condition of that if to handle a new scenario. But again, if advertising companies get to know again, they can do some more experiments. So, in short, you have to come back again and again and change the logic of your code to make sure that your program always works. This does not happen in machine learning. In machine learning, since you are learning from data, if there are changes in the data, then your logic also starts changing automatically. And that is the beauty of machine learning, that you have to write just one program, just one algorithm, and everything will be handled by that algorithm. One more scenario where machine learning is useful in comparison to normal traditional software programming. I will give you one example. Something so difficult, where you cannot write cases because there will be so many cases that you cannot even think of. Like image classification. Let's say you want to classify dogs. Is there a dog in a picture or not? Right. Now, there are thousands of breeds of dogs which are seen very differently. Some dogs look very big, some are very small. There is a lot of difference in colors. There is a lot of difference in ears. In many ways, dogs are different in different breeds. Right. Now, if you are told that you have to create a program which can tell by looking at the image whether there is a dog or not. Can you think how many cases you will have to write to incorporate each and every dog breed? You cannot do so. You cannot do it. Here you will have to adopt the same way in which we human beings learn to identify dogs. What is that way? We have been shown since childhood. Our parents show us. See, that is a dog. That is not a dog. That is a cat. Right. So, our brain tag things mentally. Right. It keeps learning from data. So, this is also a scenario where you cannot write programs by using software development, native software development. You will have to use machine learning. Okay. One more important use case of machine learning is data mining. Okay. So, what is data mining? I will tell you. Sometimes, I mean, what is data analysis? Let's discuss that first. So, data analysis is a process where you find patterns or you look for hidden information. Right. By plotting graphs and all. Right. That is data analysis. But sometimes, some information is very hidden which cannot be seen by just plotting graphs. I will give you one scenario. For example, by looking at the email, by reading only the email content, I may not be able to find out which keywords are there because of which an email becomes spam. So, if I want to find out this thing, then what will I do? I will do data mining. What do you do in data mining? By applying a machine learning algorithm on a data, you create a prediction model. Okay. Like email spam classifier. Right. Now, what can you do? You can come back and see what patterns your machine learning model has picked. Okay. I mean, if a huge word is coming five times or more than that, or if its probability is to come this much in the mail, then you are calling it spam. If it is coming this much, then you are not calling it spam. So, after doing machine learning, the information you have, if you can get something important out of it, about your data, that thing is known as data mining. So, what happens a lot of times is that to find out the hidden patterns, to do that kind of data analysis, you implement machine learning. And this thing is called data mining. So, again, machine learning is a very important thing to do data mining. Okay. So, in these two, three, four cases, I guess you are understanding why machine learning is so important and why it has suddenly spread all over the world. Okay. So, I wanted to share this with you. Next, we will discuss I mean, what is the history of machine learning? I mean, we should also know this a little bit. If we are going to start learning a new technology, we should learn what is its history. Okay. So, if you talk about history, I personally think that the history of machine learning is very much like Nawazuddin Siddiqui. I hope you know Nawazuddin Siddiqui. He is a great actor, right? Just like Nawazuddin Siddiqui, machine learning had come into the industry long ago. Just like Nawazuddin Siddiqui is in the industry for a long time. I mean, I remember I saw him in Munna Bhai MBBS, I saw him playing a very small role. He was playing the role of a thief. Just like that, machine learning has been in the industry for the last 40-50 years. But whenever that concrete, what is it called? Important technology could not be made. Until very recent, those are Machine learning could be made only after 2010, which is machine learning today. Okay. Just like Nawazuddin Siddiqui, who was very successful recently. So, if you talk about Nawazuddin Siddiqui, what can be the reason for its success? That recently these OTT platforms came, your audiences started preferring content-based cinema. So, a paradigm shift came, right? Because of which, Nawazuddin Siddiqui is now one of the premium actors in our country. Same interesting things happened with machine learning. All the theory, all the maths, was there from a long time. Researchers were working from a long time. But machine learning was not that famous. Because the problem was that machine learning needs data to do its work. Which we discussed first. Unfortunately, at that time, gathering data and labeling it was quite tedious. Second problem was hardware. If you can get data, you didn't have such hardware, such a machine, which could run those algorithms on that much data. After 2010, the evolution of the internet, the evolution of the smartphone, solved both these problems. We are generating data very fast. You can see your own life. From waking up in the morning, to sleeping in the evening, you are generating a lot of data alone. 4 billion people like you use the internet on earth. Imagine how much data is being generated daily. In fact, from the beginning, since the time human beings came to earth, from then till 2015, the digital data that was created, that much data, we created again in 2016, within one year. That is the speed at which we are generating data. So, this huge amount of data is actually aiding the growth of machine learning. Second thing, hardware. If you talk about today's date, today you have 12 GB of RAM in your pocket, you have GPUs in your pocket, which the previous research scientists could not get. At that time, even 128 MB RAM was a big deal. But today, we have got good hardware, and good algorithms, and good data, because of which machine learning is enjoying its success. And to be honest, this is not going to stop now. This curve will go up and up. And that is why, at this point, there are a lot of jobs. If you talk about jobs, so, at this point, when people see, there are so many jobs, and getting such a good salary, so, I want to do a little discussion that, what do you think? Do you think, the success that is there now, the speed at which machine learning is growing, the kind of salaries that are being given in the industry, will such salaries always be given? The answer is no. This is pure economics, guys. When Java came in the new market, very few people knew Java. But companies needed Java. Because, in companies, the competition of other companies, they were implementing Java. So, as a company, I also needed Java. In my software. Okay? So, for that, I had to hire people. And when I am hiring in the market, then I am realizing that, there is not much talent in the market. So, for the available talent, a lot of companies are fighting for it. So, obviously, the salary of that talent, that resource, that human being, has increased. Simple economics. But, now, the same thing is happening in machine learning, by the way. That, now, machine learning is not being taught in colleges. And, even now, a lot of engineers don't know machine learning. Which is slowly changing. Now, what is happening because of this is that, every time companies, they go to a college, they find only, 5% or 10% students, they know machine learning. And for that, they have to fight. So, the salary increases. Right? But, what will happen slowly is that, by increasing the salaries, uh, a kind of, uh, overall impact is being created that, this is a very powerful technology, it has a lot of money, and a lot of people are writing about it, talking about it. Because of which, what is happening is that, a buzz is being created. And because of that buzz being created, a lot of people are starting to study machine learning. And when a lot of people are starting to study machine learning, then over the years, in the next 5-10 years, what will happen is that, everyone will start knowing machine learning. At least, a lot of the population will start knowing machine learning. Like today, in the case of Java. And once, a lot of people will start knowing machine learning, those salaries will be normalized. Because now, companies will have an option, if they don't want to hire this, then they have to hire someone else. And, that is why they won't pay, that much of salary, uh, which they are currently giving to, graduates or, you know, experienced candidates. So, the good part is that, we are at a time right now, learning machine learning, which, we are learning at the time of rising. Any technology graph, is like this. Means, first it goes up, then it comes down. The good part is that, at this point, the people who are learning machine learning, and working in it, we are on the rising curve. And, it's time right now, I feel so. And, if we learn it right now, then, we will enjoy the same success, that machine learning is enjoying currently. Okay. So, yeah, I know it's a big video, but yeah, this was the introduction, that I wanted to, uh, take, share with you. Uh, in the next video, we'll cover one more important topic, which is about beginners, who have a lot of doubt, what is the difference between AI, ML, and TL, Deep Learning. Okay. We'll cover that next, uh, day, which is, tomorrow, actually Monday. Okay. So, yeah guys, that's it for the video. I hope you liked it. Uh, if you're planning to follow this entire, uh, series, 100 days of ML, please consider subscribing. Uh, thanks for watching."
+}
